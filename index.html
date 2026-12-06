@@ -1,6 +1,29 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Shayma Mariey&#39;s E-Portfolio</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>Shayma Mariey · Multidisciplinary Digital Designer</title>
+<meta name="description" content="Shayma Mariey is a multidisciplinary digital designer and frontend developer in Doha, Qatar. She designs and builds websites, apps, dashboards and brand identities in English and Arabic.">
+<meta name="author" content="Shayma Mariey">
+<link rel="canonical" href="https://shaymae112.github.io/Shayma-Marieys-E-Portfolio/">
+<meta name="theme-color" content="#33241F">
+<link rel="icon" type="image/png" href="mono-burgundy.png">
+<link rel="apple-touch-icon" href="og/touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shayma Mariey">
+<meta property="og:title" content="Shayma Mariey · A creative mind, a digital perspective.">
+<meta property="og:description" content="Shayma Mariey is a multidisciplinary digital designer and frontend developer in Doha, Qatar. She designs and builds websites, apps, dashboards and brand identities in English and Arabic.">
+<meta property="og:url" content="https://shaymae112.github.io/Shayma-Marieys-E-Portfolio/">
+<meta property="og:image" content="https://shaymae112.github.io/Shayma-Marieys-E-Portfolio/og/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Shayma Mariey, multidisciplinary digital designer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shayma Mariey · A creative mind, a digital perspective.">
+<meta name="twitter:description" content="Shayma Mariey is a multidisciplinary digital designer and frontend developer in Doha, Qatar. She designs and builds websites, apps, dashboards and brand identities in English and Arabic.">
+<meta name="twitter:image" content="https://shaymae112.github.io/Shayma-Marieys-E-Portfolio/og/og-image.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Shayma Mariey","jobTitle":"Multidisciplinary Digital Designer","url":"https://shaymae112.github.io/Shayma-Marieys-E-Portfolio/","image":"https://shaymae112.github.io/Shayma-Marieys-E-Portfolio/og/og-image.jpg","address":{"@type":"PostalAddress","addressLocality":"Doha","addressCountry":"QA"},"alumniOf":{"@type":"CollegeOrUniversity","name":"University of Doha for Science and Technology"},"knowsLanguage":["English","Arabic"],"sameAs":["https://www.linkedin.com/in/shayma-mariey-9653a5322/","https://github.com/shaymae112"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -1880,7 +1903,460 @@ html.js .tl5-c.rv.in:hover{transform:translateY(-6px);transition-delay:0s}
 #freelance .feat{margin-top:0}
 #freelance .fl-p{background:#dfe8f2}
 #freelance .fl-p .feat-img{object-position:50% 20%}
+
+/* the services sheet now slides over the hero; About sits flat */
+/* ===== draft 30: independent studio redesign ===== */
+:root{--ok:#4E7A52}
+:focus-visible{outline:2px solid var(--bord);outline-offset:3px}
+.dark :focus-visible{outline-color:var(--cream)}
+
+/* nav call to action */
+.nav ul .nav-cta a{border:1px solid currentColor;padding:9px 16px;transition:background .35s var(--out),color .35s var(--out)}
+.nav ul .nav-cta a::after{display:none}
+.nav ul .nav-cta a:hover{background:var(--esp);color:var(--cream)}
+.nav.ondark ul .nav-cta a:hover{background:var(--cream);color:var(--esp)}
+@media (max-width:900px){.nav ul .nav-cta a{border:0;padding:16px 0}.nav ul .nav-cta a:hover{background:none;color:inherit}}
+
+/* hero */
+.hero-eye{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:clamp(14px,2.4vh,26px);font-weight:600;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
+.hero-eye b{color:var(--bord);font-weight:600}
+.hero-eye b::after{content:"";display:inline-block;width:28px;height:1px;background:currentColor;vertical-align:middle;margin-left:14px;opacity:.6}
+.hero h1.h1t{font-size:clamp(50px,min(7.6vw,12.8vh),146px);line-height:.88;letter-spacing:-.025em}
+.hero h1.h1t .ep{font-style:italic;color:var(--bord)}
+.hero-intro{margin-top:clamp(16px,2.6vh,28px);font-family:var(--body);font-size:clamp(17px,1.35vw,20px);line-height:1.6;color:var(--esp);max-width:44ch}
+@media (min-width:901px){.hero-txt{max-width:min(60%,900px)}}
+.hero-foot{justify-content:space-between;flex-wrap:wrap;gap:14px 28px}
+.hf-x{font-weight:600;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
+.hf-x{display:none}
+.hero-foot .scrollcue{display:none}
+.avail{display:inline-flex;align-items:center;gap:10px;padding:9px 16px 9px 13px;border:1px solid var(--line);border-radius:99px;font-weight:600;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--esp);background:rgba(245,239,219,.35)}
+.avail i{position:relative;width:8px;height:8px;border-radius:50%;background:var(--ok);flex:none}
+.avail i::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1px solid var(--ok);animation:pulse 2.4s var(--out) infinite}
+@keyframes pulse{from{transform:scale(.6);opacity:.9}to{transform:scale(1.8);opacity:0}}
+.dark .avail{color:var(--cream);border-color:var(--lined);background:rgba(245,239,219,.06)}
+.dark .avail i{background:#9CC59E}.dark .avail i::after{border-color:#9CC59E}
+@media (max-width:900px){
+  .hero-foot{justify-content:flex-start}
+  .hero-eye{font-size:11.5px;letter-spacing:.16em}
+  .hero-eye b::after{display:none}
+  .avail{font-size:11px;letter-spacing:.1em}
+}
+
+/* services */
+.svc{position:relative;z-index:3;padding-block:clamp(90px,10vw,160px) clamp(70px,8vw,120px)}
+.svc-h{display:grid;grid-template-columns:var(--split);column-gap:var(--gx);row-gap:24px;align-items:end;margin-bottom:clamp(40px,5vw,72px)}
+.svc-h h2{font-size:clamp(52px,7vw,112px);line-height:.92;letter-spacing:-.025em;margin-top:22px}
+.svc-h p{font-family:var(--body);font-size:clamp(17.5px,1.3vw,20px);line-height:1.7;color:var(--mut);max-width:52ch}
+.svc-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--esp)}
+.sv{display:grid;grid-template-columns:clamp(44px,5vw,80px) minmax(0,1.25fr) minmax(0,.95fr) minmax(0,1fr);column-gap:clamp(18px,2.6vw,44px);row-gap:22px;padding-block:clamp(32px,4vw,56px);border-bottom:1px solid var(--line);align-items:start}
+.sv-n{font-family:var(--serif);font-size:clamp(22px,2vw,30px);line-height:1;color:var(--bord);padding-top:.35em}
+.sv h3{font-size:clamp(34px,3.4vw,56px);line-height:.98;letter-spacing:-.015em}
+.sv-hook{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(21px,1.7vw,26px);line-height:1.25;color:var(--bord);margin-top:14px}
+.sv-t>p:not(.sv-hook){font-family:var(--body);font-size:17px;line-height:1.7;color:var(--mut);margin-top:14px;max-width:48ch}
+.sv-go{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-weight:600;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:4px}
+.sv-go i{font-style:normal;transition:transform .4s var(--out)}
+.sv-go:hover i{transform:translateX(5px)}
+.sv-l{list-style:none;margin:0;padding:0;font-family:var(--body);font-size:16.5px;line-height:1.45}
+.sv-l li{padding:11px 0;border-top:1px solid var(--line);display:flex;gap:12px}
+.sv-l li:first-child{border-top:0;padding-top:4px}
+.sv-l li::before{content:"";flex:none;width:12px;height:1px;background:var(--bord);margin-top:.72em}
+.sv-img{margin:0;aspect-ratio:4/3;overflow:hidden;background:#E6DBC6}
+.sv-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--out)}
+.sv:hover .sv-img img{transform:scale(1.04)}
+.svc-cta{display:flex;align-items:center;justify-content:space-between;gap:24px 40px;flex-wrap:wrap;margin-top:clamp(36px,4vw,60px)}
+.svc-cta p{font-family:var(--serif);font-size:clamp(26px,2.6vw,40px);line-height:1.15;max-width:30ch}
+@media (max-width:1100px){.sv{grid-template-columns:clamp(44px,5vw,80px) minmax(0,1fr) minmax(0,1fr)}.sv-img{grid-column:2/-1}}
+@media (max-width:900px){.svc-h{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:700px){.sv{grid-template-columns:minmax(0,1fr)}.sv-img{grid-column:auto;order:-1}.sv-n{padding-top:0}}
+
+/* work: category tabs, richer cards, next-project tile */
+.wtabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(14px,2vw,28px);margin-top:clamp(30px,4vw,56px)}
+.wtabs a{display:flex;align-items:baseline;gap:12px;padding:16px 0;border-top:1px solid var(--esp);font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;transition:color .3s}
+.wtabs em{font-style:normal;font-family:var(--serif);font-size:20px;letter-spacing:0;color:var(--bord)}
+.wtabs a:hover{color:var(--bord)}
+@media (max-width:700px){.wtabs{grid-template-columns:minmax(0,1fr)}.wtabs a{padding:12px 0}}
+.grp-h h3 .ital{font-weight:300}
+.cmeta.cm3{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding-top:22px}
+.cm3 .lab{padding-top:0;color:var(--mut);font-size:12.5px}
+.cm3 h4{margin-top:2px}
+.cm3 .c-d{font-family:var(--body);font-size:16.5px;line-height:1.6;color:var(--mut);max-width:50ch}
+.cm3 .c-r{font-family:var(--body);font-size:15.5px;line-height:1.5;color:var(--esp);margin-top:4px}
+.cm3 .c-r b{display:inline-block;margin-right:10px;font-weight:600;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--bord)}
+.cm3 .c-t{list-style:none;margin:4px 0 6px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.cm3 .c-t li{padding:4px 11px;border:1px solid var(--line);font-size:12.5px;letter-spacing:.04em;color:var(--esp)}
+.dark .cm3 .lab,.dark .cm3 .c-d{color:var(--mutd)}
+.dark .cm3 .c-r{color:var(--cream)}.dark .cm3 .c-r b{color:var(--mutd)}
+.dark .cm3 .c-t li{border-color:var(--lined);color:var(--cream)}
+.grid.pro{margin-top:clamp(40px,5vw,72px)}
+.nextp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:20px clamp(24px,4vw,64px);margin-top:clamp(18px,2vw,28px);padding:clamp(26px,3vw,44px);border:1px solid var(--esp);color:var(--esp);transition:background .5s var(--out),color .5s var(--out)}
+.np-l{display:flex;flex-direction:column;gap:14px}
+.nextp b{font-family:var(--serif);font-weight:400;font-size:clamp(40px,4.4vw,72px);line-height:.95;letter-spacing:-.02em;color:inherit}
+.np-r{display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.next-p{font-family:var(--body);font-size:16.5px;line-height:1.65;color:var(--mut);max-width:46ch}
+.nextp:hover{background:var(--esp);color:var(--cream)}
+.nextp:hover .next-p,.nextp:hover .lab{color:var(--mutd)}.nextp:hover .ital{color:var(--cream)}
+.nextp:hover .cbtn{background:var(--cream);color:var(--esp);box-shadow:none}
+@media (max-width:900px){.nextp{grid-template-columns:minmax(0,1fr)}}
+.morelink{display:inline-flex;align-items:center;gap:12px;margin-top:clamp(34px,4vw,56px);font-weight:600;font-size:13px;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:5px}
+.morelink i{font-style:normal;transition:transform .4s var(--out)}.morelink:hover i{transform:translateX(6px)}
+.feat-f li em{min-width:7.5em}
+
+/* case study at a glance */
+.brief{margin-bottom:clamp(50px,6vw,96px);margin-top:clamp(56px,7vw,110px);border-top:1px solid var(--esp);padding-top:clamp(22px,2.4vw,32px)}
+.brief-h{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:clamp(26px,3vw,44px)}
+.brief-h h3{font-size:clamp(36px,3.8vw,60px);line-height:1;letter-spacing:-.015em;order:-1}
+.brief-g{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:0}
+.brief-g>div{padding:0 clamp(14px,1.6vw,26px);border-left:1px solid var(--line)}
+.brief-g>div:first-child{padding-left:0;border-left:0}
+.brief-g dt{display:flex;align-items:baseline;gap:10px;font-weight:600;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--bord);margin-bottom:12px}
+.brief-g dt em{font-style:normal;font-family:var(--serif);font-size:18px;letter-spacing:0;color:var(--mut)}
+.brief-g dd{margin:0;font-family:var(--body);font-size:16.5px;line-height:1.65;color:var(--esp)}
+.brief-band{padding-block:clamp(40px,5vw,80px)}
+.brief-band .brief{margin-top:0}
+@media (max-width:1100px){.brief-g{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}.brief-g>div{padding:20px 0 0;border-left:0;border-top:1px solid var(--line)}.brief-g>div:nth-child(even){padding-left:clamp(14px,2vw,28px)}.brief-g>div:first-child{padding-top:20px}.brief-g>div:last-child{grid-column:1/-1;padding-left:0}}
+@media (max-width:600px){.brief-g{grid-template-columns:minmax(0,1fr)}.brief-g>div:nth-child(even){padding-left:0}}
+
+/* experience: companies + link */
+.xr-cos{padding-bottom:clamp(22px,3vw,34px)}
+.xr-cos .lab{display:block;color:var(--mutd);margin-bottom:14px}
+.xr-lg{display:flex;flex-wrap:wrap;gap:10px}
+.xr-lg .ltile{width:clamp(104px,10vw,140px);aspect-ratio:16/10;border-radius:10px}
+.xr-lg .ltile img{width:62%;height:62%}
+.xr-go{display:inline-flex;align-items:center;gap:12px;margin-bottom:clamp(26px,3vw,40px);font-weight:600;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--cream);border-bottom:1px solid currentColor;padding-bottom:5px}
+.xr-go i{font-style:normal;transition:transform .4s var(--out)}.xr-go:hover i{transform:translateX(6px)}
+
+/* recognition */
+.rec-h h2{font-size:clamp(50px,6.4vw,104px);line-height:.94;letter-spacing:-.025em;margin-top:22px;max-width:14ch}
+.aw{list-style:none;margin:clamp(36px,4vw,60px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(20px,3vw,48px)}
+.aw li{display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--esp);padding-top:20px}
+.aw-y{font-weight:600;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--bord)}
+.aw b{font-family:var(--serif);font-weight:400;font-size:clamp(28px,2.5vw,38px);line-height:1.05}
+.aw li>span:last-child{font-family:var(--body);font-size:16.5px;line-height:1.6;color:var(--mut)}
+@media (max-width:900px){.aw{grid-template-columns:minmax(0,1fr)}}
+.tst{display:grid;grid-template-columns:var(--split);column-gap:var(--gx);row-gap:18px;margin-top:clamp(50px,6vw,90px);padding:clamp(26px,3vw,44px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tst-q{font-family:var(--serif);font-style:italic;font-size:clamp(26px,2.6vw,40px);line-height:1.15;color:var(--esp);max-width:26ch}
+.tst-e>p:not(.tst-q){font-family:var(--body);font-size:16.5px;color:var(--mut);margin:14px 0 18px}
+.tst-g{display:grid;gap:30px}
+.tq{margin:0}.tq blockquote{margin:0;font-family:var(--serif);font-size:clamp(24px,2.2vw,34px);line-height:1.25}
+.tq figcaption{margin-top:14px;font-size:15px;color:var(--mut)}.tq figcaption b{display:block;color:var(--esp);font-weight:600}
+@media (max-width:900px){.tst{grid-template-columns:minmax(0,1fr)}}
+#recognition .certs{margin-top:clamp(56px,6vw,96px)}
+
+/* contact + enquiry form */
+.ct3{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:var(--gx);row-gap:48px;align-items:start}
+.ct3-l h2{font-size:clamp(46px,5.4vw,88px);line-height:.94;letter-spacing:-.025em;margin-top:22px}
+.ct3-p{margin:24px 0 22px;font-family:var(--body);font-size:18px;line-height:1.7;color:rgba(245,239,219,.78);max-width:42ch}
+.ct3 .crows{margin-top:clamp(26px,3vw,40px);max-width:none}
+.ct3 .crow{grid-template-columns:96px minmax(0,1fr) auto;padding:15px 0}
+.ct3 .crow .v{font-size:clamp(19px,1.6vw,24px)}
+.ct3 .cvbtn{margin-top:30px}
+.enq{padding:clamp(24px,3vw,46px);border:1px solid var(--lined);background:rgba(24,10,14,.22)}
+.enq-h p{margin-top:10px;font-family:var(--body);font-size:16px;color:var(--mutd)}
+.enq-h .lab{color:var(--cream)}
+.f2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.fld{display:grid;gap:6px;margin-top:22px}
+.fld>span{font-weight:600;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mutd)}
+.fld>span i{font-style:normal;color:#E9C981}
+.fld>span em{font-style:normal;text-transform:none;letter-spacing:0;font-weight:400}
+.fld input,.fld select,.fld textarea{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(245,239,219,.38);color:var(--cream);font-family:var(--body);font-size:17.5px;line-height:1.5;padding:10px 0;border-radius:0;transition:border-color .3s,box-shadow .3s;-webkit-appearance:none;appearance:none}
+.fld select{cursor:pointer;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 12px) 55%,calc(100% - 6px) 55%;background-size:6px 6px;background-repeat:no-repeat;padding-right:28px}
+.fld select option{color:var(--esp);background:var(--cream)}
+.fld textarea{resize:vertical;min-height:120px}
+.fld input::placeholder,.fld textarea::placeholder{color:rgba(245,239,219,.42)}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-bottom-color:var(--cream);box-shadow:0 1px 0 var(--cream)}
+.fld.err input,.fld.err select,.fld.err textarea{border-bottom-color:#F2A7A7;box-shadow:0 1px 0 #F2A7A7}
+.enq-f{display:flex;align-items:center;flex-wrap:wrap;gap:16px 24px;margin-top:32px}
+.contact .enq .btn{background:var(--cream);color:var(--bord);border-color:var(--cream)}
+.contact .enq .btn:hover{background:#fff;border-color:#fff}
+.enq-s{font-family:var(--body);font-size:15.5px;line-height:1.5;color:var(--mutd);max-width:40ch}
+.enq-s.is-err{color:#F6C3C3}.enq-s.is-ok{color:#CFE3C8}
+.enq-s a{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:1000px){.ct3{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.f2{grid-template-columns:minmax(0,1fr)}.ct3 .crow{grid-template-columns:minmax(0,1fr) auto}.ct3 .crow .lab{grid-column:1/-1}}
+.feat+.grid,.feat+.nextp+.grid{margin-top:clamp(40px,5vw,72px)}
+
+
+/* ===== draft 31 ===== */
+/* hero: minimal */
+.hero-meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-weight:600;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--esp)}
+.hero-meta span{color:var(--mut);display:inline-flex;align-items:center;gap:14px}
+.hero-meta span::before{content:"";width:36px;height:1px;background:currentColor;opacity:.6}
+.hero-role{margin-top:clamp(26px,5vh,56px);margin-bottom:clamp(10px,1.6vh,18px);font-weight:600;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--bord)}
+.hero h1.h1t{font-size:clamp(54px,min(8.4vw,14.2vh),164px);line-height:.88}
+.hero-cta{margin-top:clamp(26px,4.4vh,46px)}
+.hero-go i{font-style:normal;font-size:17px;letter-spacing:0;transition:transform .45s var(--out)}
+.hero-go:hover i{transform:translate(3px,-3px)}
+.hf-place{font-weight:600;font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--mut)}
+@media (max-width:900px){.hero-meta{font-size:11.5px;letter-spacing:.18em}.hero-meta span::before{width:20px}}
+
+/* services: an explorer you can play with */
+.svx{position:relative;z-index:3;padding-block:clamp(90px,10vw,150px)}
+.svx-h{display:grid;grid-template-columns:var(--split);column-gap:var(--gx);row-gap:22px;align-items:end;margin-bottom:clamp(40px,5vw,72px)}
+.svx-h h2{font-size:clamp(50px,6.6vw,108px);line-height:.92;letter-spacing:-.025em;margin-top:22px}
+.svx-h p{font-family:var(--body);font-size:clamp(17px,1.3vw,19.5px);line-height:1.7;color:rgba(245,239,219,.75);max-width:46ch}
+.sx{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:var(--gx);row-gap:30px;align-items:start}
+.sx-list{display:flex;flex-direction:column;border-bottom:1px solid var(--lined)}
+@media (min-width:901px){.sx-list{position:sticky;top:110px}}
+.sx-t{position:relative;display:grid;grid-template-columns:clamp(40px,4vw,60px) minmax(0,1fr) auto;align-items:baseline;gap:10px;width:100%;padding:clamp(18px,2.2vw,30px) 0;border:0;border-top:1px solid var(--lined);background:none;color:rgba(245,239,219,.42);text-align:left;font:inherit;cursor:pointer;transition:color .45s var(--out)}
+.sx-t em{font-style:normal;font-family:var(--serif);font-size:clamp(18px,1.6vw,24px)}
+.sx-t b{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3vw,50px);line-height:1;letter-spacing:-.01em;transition:transform .6s var(--out)}
+.sx-t::after{content:"\2192";font-size:22px;opacity:0;transform:translateX(-12px);transition:opacity .4s,transform .5s var(--out)}
+.sx-t:hover{color:rgba(245,239,219,.8)}
+.sx-t.on{color:var(--cream)}
+.sx-t.on b{font-style:italic;transform:translateX(clamp(8px,1vw,16px))}
+.sx-t.on em{color:#E9C981}
+.sx-t.on::after{opacity:1;transform:none;color:#E9C981}
+.sx-bar{position:absolute;left:0;right:0;bottom:-1px;height:1px;background:#E9C981;transform:scaleX(0);transform-origin:left}
+.sx-t.on .sx-bar{transform:scaleX(1);transition:transform .5s var(--out)}
+.sx.run .sx-t.on .sx-bar{transform:scaleX(0);animation:sxbar 6.5s linear forwards}
+@keyframes sxbar{to{transform:scaleX(1)}}
+.sx-stage{perspective:1400px;--rx:0deg;--ry:0deg}
+.sx-p{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,2.4vw,36px)}
+.sx-p[hidden]{display:none}
+.sx-img{grid-column:1/-1;margin:0;aspect-ratio:16/9;overflow:hidden;background:#3d2b25;transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .6s var(--out);box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.sx-img img{width:100%;height:100%;object-fit:cover}
+.sx-p.on .sx-img{animation:sxwipe 1s var(--out) both}
+.sx-p.on .sx-img img{animation:sxzoom 1.6s var(--out) both}
+.sx-p.on .sx-b>*{animation:sxup .8s var(--out) both}
+.sx-p.on .sx-b>*:nth-child(2){animation-delay:.06s}.sx-p.on .sx-b>*:nth-child(3){animation-delay:.12s}.sx-p.on .sx-b>*:nth-child(4){animation-delay:.18s}.sx-p.on .sx-b>*:nth-child(5){animation-delay:.24s}
+@keyframes sxwipe{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+@keyframes sxzoom{from{transform:scale(1.12)}to{transform:none}}
+@keyframes sxup{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.sx-b{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px clamp(20px,2.4vw,40px);align-items:start}
+.sx-hook{grid-column:1/-1;font-family:var(--serif);font-style:italic;font-size:clamp(26px,2.4vw,38px);line-height:1.15;color:#E9C981}
+.sx-d{font-family:var(--body);font-size:17px;line-height:1.7;color:rgba(245,239,219,.8)}
+.sx-l{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;align-content:start}
+.sx-l li{padding:7px 14px;border:1px solid var(--lined);border-radius:99px;font-size:14.5px;color:var(--cream)}
+.sx-seen{grid-column:1/2}
+.sx-seen .lab{display:block;color:var(--mutd);margin-bottom:10px}
+.sx-seen div{display:flex;flex-wrap:wrap;gap:6px 20px}
+.sx-seen a{display:inline-flex;align-items:center;gap:8px;font-family:var(--serif);font-size:22px;color:var(--cream);border-bottom:1px solid var(--lined);padding-bottom:2px;transition:border-color .3s}
+.sx-seen a i{font-style:normal;font-size:15px;transition:transform .4s var(--out)}
+.sx-seen a:hover{border-color:#E9C981}.sx-seen a:hover i{transform:translateX(4px)}
+.sx-go{align-self:end;justify-self:start;background:var(--cream);color:var(--esp);border-color:var(--cream)}
+.sx-go:hover{background:#E9C981;border-color:#E9C981}
+.sx-go i{font-style:normal}
+@media (max-width:900px){
+  .svx-h{grid-template-columns:minmax(0,1fr)}
+  .sx{grid-template-columns:minmax(0,1fr)}
+  .sx-t{padding:16px 0}.sx-t b{font-size:clamp(24px,7vw,34px)}
+  .sx-b{grid-template-columns:minmax(0,1fr)}
+  .sx-seen{grid-column:auto}
+}
+
+/* recognition & credentials */
+.rec-h p{margin-top:20px;font-family:var(--body);font-size:17px;color:var(--mut);max-width:52ch}
+#recognition .certs{margin-top:clamp(50px,6vw,90px)}
+
+/* contact */
+.ct4{display:grid;gap:22px;padding-bottom:clamp(50px,6vw,90px);border-bottom:1px solid var(--lined)}
+.ct4 h2{font-size:clamp(52px,7.4vw,128px);line-height:.92;letter-spacing:-.03em;max-width:14ch}
+.ct4-r{display:flex;align-items:center;justify-content:space-between;gap:28px 48px;flex-wrap:wrap;margin-top:8px}
+.ct4-r p{font-family:var(--body);font-size:clamp(18px,1.5vw,22px);line-height:1.6;color:rgba(245,239,219,.8);max-width:40ch}
+.ct4-go{flex:none;display:grid;place-items:center;align-content:center;gap:4px;width:clamp(130px,13vw,176px);aspect-ratio:1;border-radius:50%;background:var(--cream);color:var(--bord);font-weight:600;font-size:13px;letter-spacing:.2em;text-transform:uppercase;transition:transform .6s var(--out),background .3s}
+.ct4-go i{font-style:normal;font-size:24px;letter-spacing:0;transition:transform .5s var(--out)}
+.ct4-go:hover{transform:scale(1.06) rotate(-4deg);background:#fff}
+.ct4-go:hover i{transform:translate(4px,-4px)}
+.contact .ct3{margin-top:clamp(44px,5vw,80px)}
+.ct3-l>.lab{display:block;color:var(--mutd)}
+.ct3-l .crows{margin-top:14px}
+
+/* About slides over the hero as an opaque sheet */
+.about.tx{background:#EFE4CD}
+.about{isolation:isolate}
+.about::before{display:block;content:"";position:absolute;inset:0;border-radius:inherit;background:url(texture.jpg) center/cover fixed;opacity:.34;mix-blend-mode:multiply;pointer-events:none;z-index:-1}
+
+/* ===== draft 32 ===== */
+/* hero: one quiet line above the tagline */
+.hero-role{margin-top:0}
+/* services slides over About like a sheet */
+.svx{z-index:4;margin-top:-6vh;--k:1;border-radius:calc(var(--k) * 56px) calc(var(--k) * 56px) 0 0;box-shadow:0 -40px 80px rgba(20,8,6,calc(.12 + var(--k) * .28))}
+#about .ab2,#about .wrap{transform-origin:50% 100%;will-change:transform,opacity}
+/* services: roomier panel, whole images */
+.sx{column-gap:clamp(32px,5vw,96px)}
+.sx-p{display:block}
+.sx-img{aspect-ratio:auto;background:none;box-shadow:0 40px 80px -40px rgba(0,0,0,.65)}
+.sx-img img{height:auto;object-fit:contain}
+.sx-b{display:block;padding-top:clamp(30px,3.4vw,48px)}
+.sx-hook{font-size:clamp(28px,2.6vw,42px);line-height:1.12}
+.sx-d{margin-top:16px;font-size:17.5px;line-height:1.75;max-width:56ch}
+.sx-cols{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px clamp(28px,4vw,64px);margin-top:clamp(30px,3vw,44px);padding-top:clamp(24px,2.6vw,34px);border-top:1px solid var(--lined)}
+.sx-inc .lab,.sx-seen .lab{display:block;color:var(--mutd);margin-bottom:14px}
+.sx-l{display:block}
+.sx-l li{border:0;border-radius:0;padding:11px 0 11px 24px;border-bottom:1px solid var(--lined);font-size:16.5px;line-height:1.45;color:rgba(245,239,219,.88);position:relative}
+.sx-l li::before{content:"";position:absolute;left:0;top:1.35em;width:12px;height:1px;background:#E9C981}
+.sx-l li:last-child{border-bottom:0}
+.sx-seen ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.sx-seen a{font-size:clamp(22px,1.8vw,27px)}
+.sx-go{margin-top:clamp(30px,3vw,44px)}
+@media (max-width:700px){.sx-cols{grid-template-columns:minmax(0,1fr)}}
+
+/* recognition: clickable milestones */
+.aw li{border-top:0;padding-top:0}
+.aw-a{display:flex;flex-direction:column;gap:10px;height:100%;border-top:1px solid var(--esp);padding:20px 0 4px;transition:border-color .4s}
+.aw-a .aw-p{font-family:var(--body);font-size:16.5px;line-height:1.6;color:var(--mut);flex:1}
+.aw-a b{transition:color .4s}
+.aw-go{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;margin-top:10px;padding:11px 18px;border-radius:99px;box-shadow:inset 0 0 0 1px rgba(51,36,31,.35);font-weight:600;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;transition:background .4s var(--out),color .4s var(--out),box-shadow .4s}
+.aw-go i{font-style:normal;font-size:16px;letter-spacing:0;transition:transform .4s var(--out)}
+.aw-a:hover{border-color:var(--bord)}.aw-a:hover b{color:var(--bord)}
+.aw-a:hover .aw-go{background:var(--esp);color:var(--cream);box-shadow:none}.aw-a:hover .aw-go i{transform:translateX(4px)}
+
+/* certificates: no panel, soft rounded cards that lift */
+#recognition #certificates{margin-top:clamp(56px,6vw,96px);border-radius:0;box-shadow:none;background:none;overflow:visible;transform:none!important}
+.cert-img{aspect-ratio:auto;display:block;border-radius:14px;overflow:hidden;box-shadow:0 2px 0 rgba(51,36,31,.04),0 26px 50px -24px rgba(51,36,31,.5);transition:transform .8s var(--out),box-shadow .8s var(--out)}
+.cert-img img{height:auto;filter:none;display:block}
+.cert:hover .cert-img{transform:translateY(-8px);box-shadow:0 2px 0 rgba(51,36,31,.04),0 40px 70px -28px rgba(51,36,31,.6)}
+.cert-m{padding-top:20px}
+
+/* contact */
+.ct4-k{font-family:var(--serif);font-style:italic;font-size:clamp(24px,2.2vw,34px);color:#E9C981;margin-top:6px}
+.ct4 h2{margin-top:-4px}
+.ct-sec{display:flex;flex-wrap:wrap;align-items:center;gap:12px 32px;margin-top:26px;font-size:15.5px;color:rgba(245,239,219,.8)}
+.ct-sec em{font-style:normal;font-weight:600;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mutd);margin-right:10px}
+.ct-sec a{border-bottom:1px solid var(--lined);padding-bottom:2px;transition:border-color .3s,color .3s}
+.ct-sec a:hover{border-color:var(--cream);color:var(--cream)}
+.ct-sec #cvbtn{display:inline-flex;gap:8px;align-items:center;font-weight:600;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--cream)}
+.ct-sec #cvbtn i{font-style:normal}
+.ct3 .crows{margin-top:0}
+
+.svx.tx{background-color:#3B2A24}
+.sx-seen{grid-column:auto}
+
+.ct4-go{width:clamp(150px,13vw,180px);letter-spacing:.14em;text-align:center}
+
+/* contact: compact, two balanced columns */
+.ct5{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px clamp(32px,5vw,88px);align-items:start}
+.ct5-l h2{font-size:clamp(42px,4.6vw,76px);line-height:.95;letter-spacing:-.025em;margin-top:6px}
+.ct5-l .ct4-k{margin-top:18px}
+.ct5-p{margin-top:20px;font-family:var(--body);font-size:18px;line-height:1.65;color:rgba(245,239,219,.8);max-width:40ch}
+.ct5-go{margin-top:26px;background:var(--cream);color:var(--bord);border-color:var(--cream)}
+.ct5-go:hover{background:#fff;border-color:#fff}
+.ct5-go i{font-style:normal}
+.cc{display:grid;gap:10px;margin-top:34px}
+.cc-i{position:relative;display:flex;align-items:stretch;gap:8px}
+.cc-a{flex:1;min-width:0;display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:16px;padding:14px 18px 14px 14px;border:1px solid var(--lined);border-radius:14px;background:rgba(245,239,219,.04);transition:background .35s,border-color .35s}
+.cc-a:hover{background:rgba(245,239,219,.1);border-color:rgba(245,239,219,.5)}
+.cc-ic{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(245,239,219,.1);color:var(--cream)}
+.cc-ic svg{width:20px;height:20px}
+.cc-t{display:grid;gap:2px;min-width:0}
+.cc-t em{font-style:normal;font-weight:600;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mutd)}
+.cc-t b{font-family:var(--serif);font-weight:400;font-size:clamp(20px,1.7vw,25px);line-height:1.15;color:var(--cream);overflow-wrap:anywhere}
+.cc-go{font-size:20px;color:var(--mutd);transition:transform .45s var(--out),color .3s}
+.cc-a:hover .cc-go{transform:translate(3px,-3px);color:var(--cream)}
+.cc-copy{flex:none;padding:0 16px;border:1px solid var(--lined);border-radius:14px;background:none;color:var(--cream);font:inherit;font-weight:600;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:background .3s,border-color .3s}
+.cc-copy:hover{background:rgba(245,239,219,.1);border-color:rgba(245,239,219,.5)}
+.ct5 .ct-sec{margin-top:22px;gap:10px 26px}
+.ct5 .enq{margin-top:4px}
+@media (max-width:1000px){.ct5{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.cc-a{grid-template-columns:40px minmax(0,1fr);gap:12px}.cc-go{display:none}.cc-ic{width:40px;height:40px}}
+
+/* ===== draft 33 ===== */
+/* Work and Recognition slide up as sheets, like Services */
+#work,#recognition{position:relative;margin-top:-6vh;--k:1;border-radius:calc(var(--k) * 56px) calc(var(--k) * 56px) 0 0;box-shadow:0 -40px 80px rgba(20,8,6,calc(.1 + var(--k) * .26));isolation:isolate}
+#work{z-index:5}
+#recognition{z-index:7}
+#work.tx,#recognition.tx{background-color:#EFE4CD}
+#work::before,#recognition::before{content:"";position:absolute;inset:0;border-radius:inherit;background:url(texture.jpg) center/cover fixed;opacity:.34;mix-blend-mode:multiply;pointer-events:none;z-index:-1}
+#services .wrap,#skills .wrap{transform-origin:50% 100%;will-change:transform,opacity}
+#experience{z-index:6}
+/* contact: room to breathe */
+.ct6-top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px clamp(32px,6vw,110px);align-items:end;padding-bottom:clamp(44px,5vw,72px);border-bottom:1px solid var(--lined)}
+.ct6-h h2{font-size:clamp(46px,5.6vw,96px);line-height:.94;letter-spacing:-.025em;margin-top:6px}
+.ct6-h .ct4-k{margin-top:22px}
+.ct6-r p{font-family:var(--body);font-size:clamp(17.5px,1.4vw,20px);line-height:1.65;color:rgba(245,239,219,.82);max-width:38ch}
+.ct6-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.ct6-btns .ct5-go{margin-top:0}
+.ct6-cv{color:var(--cream);border-color:rgba(245,239,219,.6)}
+.ct6-cv i{font-style:normal}
+.ct6-cv:hover{background:rgba(245,239,219,.12);border-color:var(--cream)}
+.ct6-loc{margin-top:22px!important;font-size:15.5px!important;color:rgba(245,239,219,.75)!important}
+.ct6-loc em{font-style:normal;font-weight:600;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mutd);margin-right:12px}
+.cc4{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:clamp(40px,5vw,64px)}
+.cc4 .cc-i{display:block}
+.cc4 .cc-a{display:flex;flex-direction:column;align-items:flex-start;gap:26px;height:100%;padding:22px 22px 24px;border-radius:18px;position:relative}
+.cc4 .cc-go{position:absolute;top:22px;right:22px}
+.cc4 .has-copy .cc-go{display:none}
+.cc4 .cc-copy{position:absolute;top:18px;right:18px;padding:8px 12px;border-radius:99px;font-size:10.5px}
+.cc4 .cc-t b{font-size:clamp(19px,1.5vw,23px)}
+.enq-w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:24px clamp(28px,4vw,64px);margin-top:clamp(22px,2.4vw,32px);padding:clamp(26px,3vw,44px);border-radius:18px}
+.enq-w .enq-h p{max-width:22ch}
+.enq-g{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0 22px}
+.enq-g .fld{margin-top:0;margin-bottom:22px}
+.enq-g .g2{grid-column:span 2}.enq-g .g3{grid-column:span 3}.enq-g .g6{grid-column:1/-1}
+.enq-g textarea{min-height:92px}
+.enq-g .enq-f{margin-top:4px}
+@media (max-width:1100px){.cc4{grid-template-columns:repeat(2,minmax(0,1fr))}.enq-w{grid-template-columns:minmax(0,1fr)}.enq-w .enq-h p{max-width:none}}
+@media (max-width:900px){.ct6-top{grid-template-columns:minmax(0,1fr)}.enq-g .g2{grid-column:span 3}.enq-g .g2:nth-child(3){grid-column:1/-1}}
+@media (max-width:560px){.cc4{grid-template-columns:minmax(0,1fr)}.cc4 .cc-a{flex-direction:row;align-items:center;gap:14px}.enq-g{grid-template-columns:minmax(0,1fr)}.enq-g .fld,.enq-g .g2,.enq-g .g3,.enq-g .g2:nth-child(3){grid-column:1/-1}}
+
+/* ===== draft 34 ===== */
+/* experience: the current role */
+.xr-p .now{display:inline-flex;align-items:center;gap:8px;margin-right:14px;padding:5px 12px 5px 10px;border-radius:99px;background:rgba(156,197,158,.16);color:#CFE6CF;font-size:11px;letter-spacing:.18em}
+.xr-p .now i{width:7px;height:7px;border-radius:50%;background:#9CC59E;position:relative}
+.xr-p .now i::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1px solid #9CC59E;animation:pulse 2.4s var(--out) infinite}
+@media (max-width:900px){.xr-now .xr-p{display:inline-flex;grid-column:2/3;grid-row:2;justify-self:start;margin-top:6px}.xr-now .xr-p{font-size:0}.xr-now .xr-p .now{font-size:10.5px;margin:0}}
+/* contact: the enquiry form is a light card so it stands apart */
+.contact .enq-w{background:#F3EBDD;border:0;color:var(--esp);box-shadow:0 40px 80px -40px rgba(10,2,4,.6)}
+.contact .enq-w .enq-h .lab{color:var(--bord)}
+.contact .enq-w .enq-h p{color:var(--mut)}
+.contact .enq-w .enq-h::before{content:"";display:block;width:44px;height:2px;background:var(--bord);margin-bottom:18px}
+.contact .enq-w .fld>span{color:var(--mut)}
+.contact .enq-w .fld>span i{color:var(--bord)}
+.contact .enq-w .fld input,.contact .enq-w .fld select,.contact .enq-w .fld textarea{color:var(--esp);border-bottom-color:rgba(51,36,31,.3)}
+.contact .enq-w .fld input::placeholder,.contact .enq-w .fld textarea::placeholder{color:rgba(94,76,71,.6)}
+.contact .enq-w .fld input:focus,.contact .enq-w .fld select:focus,.contact .enq-w .fld textarea:focus{border-bottom-color:var(--bord);box-shadow:0 1px 0 var(--bord)}
+.contact .enq-w .fld.err input,.contact .enq-w .fld.err select,.contact .enq-w .fld.err textarea{border-bottom-color:#B3261E;box-shadow:0 1px 0 #B3261E}
+.contact .enq-w .btn{background:var(--bord);color:var(--cream);border-color:var(--bord)}
+.contact .enq-w .btn:hover{background:var(--bordh);border-color:var(--bordh)}
+.contact .enq-w .enq-s{color:var(--mut)}.contact .enq-w .enq-s.is-err{color:#B3261E}.contact .enq-w .enq-s.is-ok{color:#2F6B3A}
+.contact .enq-w .fld select option{color:var(--esp)}
+
+/* ===== draft 35 ===== */
+a.udst{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:currentColor;transition:color .3s}
+a.udst:hover{color:var(--bord)}
+.dark a.udst:hover{color:#E9C981}
+a.udst-logo{display:contents}
+a.udst-logo img{cursor:pointer}
+/* enquiry: split card */
+.enq2{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,2fr);margin-top:clamp(22px,2.4vw,32px);border-radius:22px;overflow:hidden;box-shadow:0 50px 100px -50px rgba(10,2,4,.75)}
+.eq-side{position:relative;background:#2B1D19;color:var(--cream);padding:clamp(28px,3.4vw,52px);display:flex;flex-direction:column;gap:18px}
+.eq-side::after{content:"";position:absolute;right:-90px;top:-90px;width:220px;height:220px;border-radius:50%;border:1px solid rgba(233,201,129,.25);pointer-events:none}
+.eq-side .lab{color:#E9C981}
+.eq-side h3{font-size:clamp(34px,3.2vw,52px);line-height:1;letter-spacing:-.015em}
+.eq-side h3 .ital{color:#E9C981}
+.eq-side>p{font-family:var(--body);font-size:16.5px;color:rgba(245,239,219,.75)}
+.eq-steps{list-style:none;margin:auto 0 0;padding:20px 0 0;display:grid;gap:14px;border-top:1px solid var(--lined)}
+.eq-steps li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:8px;align-items:baseline;font-family:var(--body);font-size:15.5px;line-height:1.5;color:rgba(245,239,219,.85)}
+.eq-steps em{font-style:normal;font-family:var(--serif);font-size:20px;color:#E9C981}
+.eq-main{background:#F3EBDD;color:var(--esp);padding:clamp(28px,3.4vw,52px)}
+.eq-main .fld{margin-top:0}
+.eq-main .fld>span{color:var(--mut)}
+.eq-main .fld>span i{color:var(--bord)}
+.svc-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.svc-chips label{cursor:pointer}
+.svc-chips input{position:absolute;opacity:0;pointer-events:none}
+.svc-chips b{display:inline-flex;align-items:center;padding:10px 16px;border-radius:99px;border:1px solid rgba(51,36,31,.28);font-family:var(--body);font-weight:500;font-size:15px;color:var(--esp);transition:background .3s,color .3s,border-color .3s}
+.svc-chips label:hover b{border-color:var(--bord)}
+.svc-chips input:checked+b{background:var(--bord);border-color:var(--bord);color:var(--cream)}
+.svc-chips input:focus-visible+b{outline:2px solid var(--bord);outline-offset:2px}
+.eq-svc.err .svc-chips b{border-color:#B3261E}
+.eq-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 24px;margin-top:28px}
+.eq-full{grid-column:1/-1}
+.eq-main .fld input,.eq-main .fld textarea{color:var(--esp);background:rgba(255,255,255,.55);border:1px solid rgba(51,36,31,.16);border-radius:10px;padding:12px 14px;font-size:16.5px}
+.eq-main .fld input::placeholder,.eq-main .fld textarea::placeholder{color:rgba(94,76,71,.55)}
+.eq-main .fld input:focus,.eq-main .fld textarea:focus{outline:none;background:#fff;border-color:var(--bord);box-shadow:0 0 0 3px rgba(70,18,34,.12)}
+.eq-main .fld.err input,.eq-main .fld.err textarea{border-color:#B3261E;box-shadow:0 0 0 3px rgba(179,38,30,.12)}
+.eq-main .fld textarea{min-height:110px}
+.eq-main .enq-f{margin-top:26px}
+.eq-main .btn{background:var(--bord);color:var(--cream);border-color:var(--bord)}
+.eq-main .btn i{font-style:normal}
+.eq-main .btn:hover{background:var(--bordh);border-color:var(--bordh)}
+.eq-main .enq-s{color:var(--mut)}.eq-main .enq-s.is-err{color:#B3261E}.eq-main .enq-s.is-ok{color:#2F6B3A}
+@media (max-width:900px){.enq2{grid-template-columns:minmax(0,1fr)}.eq-steps{margin-top:8px}}
+@media (max-width:560px){.eq-g{grid-template-columns:minmax(0,1fr)}}
 </style>
+</head>
+<body>
 
 <div class="bgfx" aria-hidden="true"><div class="bgfx-p" id="bgp"><div class="bgfx-t"></div><div class="shd a"></div><div class="shd b"></div><div class="shd c"></div></div><div class="lgt" id="lgt"></div><div class="vgn"></div></div>
 <div class="grain" aria-hidden="true"></div>
@@ -1891,8 +2367,8 @@ html.js .tl5-c.rv.in:hover{transform:translateY(-6px);transition-delay:0s}
   <div class="pl-c">
     <div class="pl-mk"><img src="mono-burgundy.webp" alt=""></div>
     <div class="pl-line"></div>
-    <div class="pl-cap"><b><span>Shayma Mariey&#39;s <em>E-Portfolio</em></span></b></div>
-    <span class="pl-corner l">Edition 2026</span><span class="pl-corner r">Doha, Qatar</span>
+    <div class="pl-cap"><b><span>Shayma <em>Mariey</em></span></b></div>
+    <span class="pl-corner l">A creative mind, a digital perspective</span><span class="pl-corner r">Doha, Qatar</span>
   </div>
 </div>
 <div class="cur" id="curtain" aria-hidden="true"><div class="cur-in"><img src="mono-cream.png" alt=""></div></div>
@@ -1902,11 +2378,11 @@ html.js .tl5-c.rv.in:hover{transform:translateY(-6px);transition-delay:0s}
     <a class="brand intro-hide" href="#top" data-sec="top" aria-label="Shayma Mariey, home"><img class="b-l" src="mono-burgundy.webp" alt=""><img class="b-d" src="mono-cream.png" alt=""><span>Shayma Mariey</span></a>
     <ul class="intro-hide">
       <li><a href="#about" data-sec="about">About</a></li>
-      <li><a href="#experience" data-sec="experience">Experience</a></li>
-      <li><a href="#skills" data-sec="skills">Skills</a></li>
-      <li><a href="#certificates" data-sec="certificates">Certificates</a></li>
+      <li><a href="#services" data-sec="services">Services</a></li>
       <li><a href="#work" data-sec="work">Work</a></li>
-      <li><a href="#contact" data-sec="contact">Contact</a></li>
+      <li><a href="#experience" data-sec="experience">Experience</a></li>
+      <li><a href="#recognition" data-sec="recognition">Recognition</a></li>
+      <li class="nav-cta"><a href="#contact" data-sec="contact">Let&#39;s connect</a></li>
     </ul>
     <button class="mnav intro-hide" id="mnav" type="button" aria-expanded="false" aria-controls="nav"><span>Menu</span><i></i></button>
   </div>
@@ -1918,14 +2394,18 @@ html.js .tl5-c.rv.in:hover{transform:translateY(-6px);transition-delay:0s}
     <div class="wrap hero-in" id="heroIn">
       <figure class="hero-cut hp" data-sp="5"><img src="me-landing.webp" alt="Portrait of Shayma Mariey" fetchpriority="high"></figure>
       <div class="hero-txt">
-        <h1><span class="ml"><span>Shayma</span></span><span class="ml"><span>Mariey&#39;s</span></span><span class="ml"><span class="ep">E-Portfolio</span></span></h1>
-        <div class="hero-cta fade" style="--d:1.1s"><a class="btn" href="#work" data-sec="work">View my work</a><a class="btn ghost" href="#contact" data-sec="contact">Get in touch</a></div>
+                <p class="hero-role fade" style="--d:.6s">Multidisciplinary Digital Designer</p>
+        <h1 class="h1t"><span class="ml"><span>A creative mind,</span></span><span class="ml"><span>a digital</span></span><span class="ml"><span class="ep">perspective.</span></span></h1>
+        <div class="hero-cta fade" style="--d:1.1s"><a class="btn hero-go" href="#work" data-sec="work">Explore my work<i aria-hidden="true">&#8599;</i></a></div>
       </div>
       <div class="hero-foot fade" style="--d:1.3s">
-        <a class="scrollcue" href="#about" data-sec="about">Scroll<i></i></a>
+        <span class="hf-place">Doha, Qatar</span>
       </div>
     </div>
   </header>
+
+
+
 
   <section class="about tx tx-l" id="about">
     <div class="ab2">
@@ -1934,22 +2414,22 @@ html.js .tl5-c.rv.in:hover{transform:translateY(-6px);transition-delay:0s}
         <div class="ab-badge" aria-hidden="true"><svg viewBox="0 0 132 132"><defs><path id="ring" d="M66,66 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text><textPath href="#ring" textLength="312" lengthAdjust="spacing">UDST Class of 2026 · UDST Class of 2026 ·</textPath></text></svg><img src="mono-cream.png" alt=""></div>
       </figure>
       <div class="ab2-txt">
-        <span class="lab rv">01 / About me</span>
-        <h2 class="rv">Designing with purpose. <span class="ital">Building with creativity.</span></h2>
-        <p class="ab-state rv">I&#39;m an Information Systems graduate from the University of Doha for Science and Technology, passionate about creating digital experiences that bring ideas to life.</p>
+        <span class="lab rv">02 / About me</span>
+        <h2 class="rv">An artistic eye <span class="ital">for the digital world.</span></h2>
+        <p class="ab-state rv">I&#39;m Shayma Mariey, an Information Systems graduate from the University of Doha for Science and Technology. I design digital experiences, and I build them too.</p>
         <div class="ab2-body rv">
-          <p>I combine creative thinking, technical knowledge and user-centred design to turn complex requirements into intuitive, engaging solutions.</p>
-          <p>My multicultural background and bilingual fluency in Arabic and English let me approach projects from different perspectives and collaborate across diverse teams.</p>
-          <p>Inspired by my passion for art and design, I pay close attention to visual detail, usability and the overall experience. I believe technology should not only work well but also feel natural, accessible and meaningful.</p>
+          <p>Art was my first language, and Information Systems taught me how to put it to work. That mix shapes everything I make: I care how an interface looks, but just as much about how it behaves, how quickly people find what they need and whether it holds up in real use.</p>
+          <p>My approach is human-centred. I start with the people a product is for, keep layouts clear and accessible, and pay attention to the small details that make an experience feel considered. Because I work across design and development, ideas don&#39;t get lost between the mockup and the live site.</p>
+          <p>At SayndTech, part of Tam Holding Group, I worked on real business projects: corporate websites in English and Arabic, mobile apps, admin dashboards and brand materials. Being fluent in both languages, I design right-to-left layouts that feel native rather than translated.</p>
         </div>
       </div>
     </div>
     <div class="wrap">
       <dl class="ab2-facts rv">
         <div class="edu"><dt>Education</dt><dd><span class="edu-row"><img class="edu-l" src="clients/mono/udst-esp-hd.png" alt="University of Doha for Science and Technology logo"><span class="edu-t">BSc Information Systems<span>University of Doha for Science and Technology, Class of 2026</span></span></span></dd></div>
-        <div><dt>Focus</dt><dd>Front-end development and UI/UX design<span>Websites, mobile apps and web apps</span></dd></div>
+        <div><dt>Focus</dt><dd>Creative design &amp; digital development<span>Websites, applications, interfaces and visual identities</span></dd></div>
         <div><dt>Languages</dt><dd>Arabic and English<span>Bilingual</span></dd></div>
-        <div><dt>Recognition</dt><dd>UHUB Entrepreneurship Award<span>2025/2026 recipient and Web Summit delegate</span></dd></div>
+        <div><dt>Based in</dt><dd>Doha, Qatar<span>Open to projects in Qatar and remotely</span></dd></div>
       </dl>
       <div class="drive2">
         <div class="drive2-h rv"><span class="lab">What drives my work</span><p>Four principles behind <span class="ital">every project.</span></p></div>
@@ -1963,14 +2443,39 @@ html.js .tl5-c.rv.in:hover{transform:translateY(-6px);transition-delay:0s}
     </div>
   </section>
 
+  <section class="svx tx tx-d dark" id="services">
+    <div class="wrap">
+      <div class="svx-h">
+        <div><span class="lab rv">03 / Services</span><h2 class="rv">Creative thinking, <span class="ital">made useful.</span></h2></div>
+        <p class="rv">Four ways I can help, from the first idea to the finished product. Choose one to see what it includes, and where you can find it in my work.</p>
+      </div>
+      <div class="sx rv" id="sx">
+        <div class="sx-list" role="tablist" aria-label="Services"><button class="sx-t on" type="button" role="tab" id="sxt-uiux" aria-controls="sxp-uiux" aria-selected="true" tabindex="0" data-k="uiux"><em>01</em><b>UI/UX Design</b><i class="sx-bar" aria-hidden="true"></i></button><button class="sx-t" type="button" role="tab" id="sxt-web" aria-controls="sxp-web" aria-selected="false" tabindex="-1" data-k="web"><em>02</em><b>Website Design &amp; Development</b><i class="sx-bar" aria-hidden="true"></i></button><button class="sx-t" type="button" role="tab" id="sxt-brand" aria-controls="sxp-brand" aria-selected="false" tabindex="-1" data-k="brand"><em>03</em><b>Branding &amp; Visual Design</b><i class="sx-bar" aria-hidden="true"></i></button><button class="sx-t" type="button" role="tab" id="sxt-digital" aria-controls="sxp-digital" aria-selected="false" tabindex="-1" data-k="digital"><em>04</em><b>Digital Solutions</b><i class="sx-bar" aria-hidden="true"></i></button></div>
+        <div class="sx-stage"><article class="sx-p on" role="tabpanel" id="sxp-uiux" aria-labelledby="sxt-uiux"><figure class="sx-img"><img src="svc/uiux.webp" alt="App screens designed in Figma" loading="lazy"></figure><div class="sx-b"><p class="sx-hook">Interfaces that feel obvious to use.</p><p class="sx-d">I map how people move through your product, then design screens that guide them, from the first wireframe to a clickable Figma prototype your developers can build from.</p><div class="sx-cols"><div class="sx-inc"><span class="lab">What&#39;s included</span><ul class="sx-l"><li>Website and mobile app design</li><li>Wireframing and prototyping</li><li>User flows and user journeys</li><li>Dashboard and admin panel design</li><li>Figma interface design</li></ul></div><div class="sx-seen"><span class="lab">See it in my work</span><ul><li><a href="#p-babybites">BabyBites<i aria-hidden="true">&rarr;</i></a></li><li><a href="#p-wezan">Wezan<i aria-hidden="true">&rarr;</i></a></li><li><a href="#p-budgetwise">BudgetWise<i aria-hidden="true">&rarr;</i></a></li></ul></div></div><a class="btn sx-go" href="#contact" data-sec="contact" data-svc="uiux">Start a UI/UX project<i aria-hidden="true">&#8599;</i></a></div></article><article class="sx-p" role="tabpanel" id="sxp-web" aria-labelledby="sxt-web" hidden><figure class="sx-img"><img src="svc/web.webp" alt="A bilingual corporate website on desktop and phone" loading="lazy"></figure><div class="sx-b"><p class="sx-hook">A site that represents you well, on every screen.</p><p class="sx-d">I design your website and build it myself, so what you approve is what goes live: responsive, fast and easy to keep up to date, in English, Arabic or both.</p><div class="sx-cols"><div class="sx-inc"><span class="lab">What&#39;s included</span><ul class="sx-l"><li>Business and corporate websites</li><li>Personal and professional portfolios</li><li>Landing pages</li><li>Responsive website development</li><li>Arabic and English websites</li></ul></div><div class="sx-seen"><span class="lab">See it in my work</span><ul><li><a href="#p-tamholding">TAM Holding Group<i aria-hidden="true">&rarr;</i></a></li><li><a href="#p-salmawael">Salma Wael<i aria-hidden="true">&rarr;</i></a></li><li><a href="#p-vibefit">VibeFit<i aria-hidden="true">&rarr;</i></a></li></ul></div></div><a class="btn sx-go" href="#contact" data-sec="contact" data-svc="web">Plan a website<i aria-hidden="true">&#8599;</i></a></div></article><article class="sx-p" role="tabpanel" id="sxp-brand" aria-labelledby="sxt-brand" hidden><figure class="sx-img"><img src="svc/brand.webp" alt="A business card designed with its own monogram" loading="lazy"></figure><div class="sx-b"><p class="sx-hook">An identity people remember, used consistently.</p><p class="sx-d">I create the logo and the visual language around it, then carry it through every touchpoint, so your business cards, presentations and website all look like one brand.</p><div class="sx-cols"><div class="sx-inc"><span class="lab">What&#39;s included</span><ul class="sx-l"><li>Logo design</li><li>Visual identity development</li><li>Typography and colour palettes</li><li>Business cards and marketing materials</li><li>Brand presentations</li></ul></div><div class="sx-seen"><span class="lab">See it in my work</span><ul><li><a href="#p-yahya">Yahya Abu Najem<i aria-hidden="true">&rarr;</i></a></li><li><a href="#p-salmawael">Salma Wael<i aria-hidden="true">&rarr;</i></a></li><li><a href="#p-sayndtech">SayndTech<i aria-hidden="true">&rarr;</i></a></li></ul></div></div><a class="btn sx-go" href="#contact" data-sec="contact" data-svc="brand">Start a brand project<i aria-hidden="true">&#8599;</i></a></div></article><article class="sx-p" role="tabpanel" id="sxp-digital" aria-labelledby="sxt-digital" hidden><figure class="sx-img"><img src="svc/digital.webp" alt="A data platform interface" loading="lazy"></figure><div class="sx-b"><p class="sx-hook">Tools that make everyday work clearer.</p><p class="sx-d">I help businesses organise information and processes into clear digital tools, and improve the websites and products they already have.</p><div class="sx-cols"><div class="sx-inc"><span class="lab">What&#39;s included</span><ul class="sx-l"><li>Business dashboards</li><li>Digital product interfaces</li><li>Website improvements</li><li>Digital transformation support</li></ul></div><div class="sx-seen"><span class="lab">See it in my work</span><ul><li><a href="#p-stocast">Stocast<i aria-hidden="true">&rarr;</i></a></li><li><a href="#p-cleany">Cleany<i aria-hidden="true">&rarr;</i></a></li><li><a href="#p-parkwise">ParkWise<i aria-hidden="true">&rarr;</i></a></li></ul></div></div><a class="btn sx-go" href="#contact" data-sec="contact" data-svc="digital">Talk about a digital solution<i aria-hidden="true">&#8599;</i></a></div></article></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="work tx tx-l" id="work">
+    <div class="wrap">
+      <div class="wk2">
+        <div class="wk2-l"><span class="lab rv">04 / Selected work</span><h2 class="rv">From concept <span class="ital">to experience.</span></h2></div>
+        <div class="wk2-r rv" style="--d:.12s"><span class="wk2-yr">2024 to 2026</span><p>Professional work for a group of Qatari companies, my strongest university and independent projects, and work commissioned by clients. Each one opens into the full story behind it.</p></div>
+      </div>
+      <nav class="wtabs rv" aria-label="Work categories"><a href="#g-pro" data-jump="g-pro"><em>01</em>Professional</a><a href="#g-ind" data-jump="g-ind"><em>02</em>Selected projects</a><a href="#g-client" data-jump="g-client"><em>03</em>Client work</a></nav>
+      <div id="workList"></div>
+    </div>
+  </section>
+
   <section class="xp3 sec-sw tx tx-d dark" id="experience">
     <div class="wrap">
-      <div class="xp3-h"><div><span class="lab rv">02 / Experience</span><h2 class="rv">Where I&#39;ve <span class="ital">worked</span></h2></div><p class="rv">From a UI/UX internship across a group of Qatari companies to mentoring, tutoring and volunteering at university. Open a role to see what I did.</p></div>
+      <div class="xp3-h"><div><span class="lab rv">05 / Experience</span><h2 class="rv">Professional <span class="ital">experience</span></h2></div><p class="rv">I&#39;m currently a Creative Studio Assistant at ZARAA STUDIOS in Saudi Arabia, supporting the Creative Director across branding, creative direction and content. Before that, at SayndTech, part of Tam Holding Group, I worked on websites, apps and dashboards for six companies.</p></div>
       <ol class="xr-list">
-<li class="xr rv open" style="--d:0.0s"><button class="xr-h" type="button" aria-expanded="true"><span class="xr-y">2026</span><span class="xr-m"><b>UI/UX Design Intern</b><em>Tam Holding Group · Doha, Qatar</em></span><span class="xr-p">Sept to Nov 2026</span><i class="xr-t" aria-hidden="true"></i></button><div class="xr-b"><div class="xr-in"><ul><li>Developed user flows and functional workflows for mobile apps, websites and admin dashboards.</li><li>Designed interactive wireframes and high-fidelity prototypes in Figma from business requirements.</li><li>Designed corporate websites and admin dashboards across the group&#39;s companies.</li><li>Created mobile app interfaces with structured layouts, clear navigation and consistent elements.</li><li>Designed corporate business cards for a 2026 project, in line with the company&#39;s identity.</li><li>Created visual identities with typography, colour palettes and graphic elements for digital and print.</li><li>Applied UI/UX principles to improve layouts, accessibility and usability, working closely with the team.</li></ul><div class="xr-chips"><span>Figma</span><span>User flows</span><span>Wireframes</span><span>Prototypes</span><span>Visual identity</span></div></div></div></li>
-<li class="xr rv" style="--d:0.06s"><button class="xr-h" type="button" aria-expanded="false"><span class="xr-y">2024</span><span class="xr-m"><b>Writing Centre Mentor</b><em>University Students · Doha, Qatar</em></span><span class="xr-p">2024 to 2025</span><i class="xr-t" aria-hidden="true"></i></button><div class="xr-b"><div class="xr-in"><ul><li>Support students in developing academic writing skills through one-on-one consultations.</li><li>Provide guidance on structure, clarity and citation practices to improve written communication.</li><li>Assist in organizing and delivering writing workshops to enhance students&#39; academic performance and confidence.</li><li>Offer constructive feedback on drafts to help students refine their ideas and strengthen overall writing quality.</li></ul></div></div></li>
-<li class="xr rv" style="--d:0.12s"><button class="xr-h" type="button" aria-expanded="false"><span class="xr-y">2024</span><span class="xr-m"><b>Tutor</b><em>Family Business, University Students · Doha, Qatar</em></span><span class="xr-p">2024 to 2025</span><i class="xr-t" aria-hidden="true"></i></button><div class="xr-b"><div class="xr-in"><ul><li>Provided homework assistance using specific curriculum and materials.</li><li>Supported students with clear communication and personalized feedback to enhance learning outcomes.</li><li>Provided one-on-one tutoring sessions, tailoring instruction to each student&#39;s needs while promoting independent learning skills.</li><li>Supported students with helpful study habits and exam strategies.</li></ul></div></div></li>
-<li class="xr rv" style="--d:0.18s"><button class="xr-h" type="button" aria-expanded="false"><span class="xr-y">2022</span><span class="xr-m"><b>Volunteer</b><em>University of Doha for Science and Technology · Doha, Qatar</em></span><span class="xr-p">2022 to 2024</span><i class="xr-t" aria-hidden="true"></i></button><div class="xr-b"><div class="xr-in"><ul><li>Supported the organization and delivery of successful community events at UDST.</li><li>Collaborated with staff and volunteers to plan engaging programs and ensure smooth operations.</li><li>Strengthened communication and coordination among service providers to deliver essential support.</li><li>Contributed ideas during meetings to improve event management and participant experience.</li></ul></div></div></li>
+<li class="xr xr-now rv open" style="--d:0.0s"><button class="xr-h" type="button" aria-expanded="true"><span class="xr-y">2026</span><span class="xr-m"><b>Creative Studio Assistant</b><em>ZARAA STUDIOS · Saudi Arabia</em></span><span class="xr-p"><span class="now"><i aria-hidden="true"></i>Present</span>Nov 2026 to present</span><i class="xr-t" aria-hidden="true"></i></button><div class="xr-b"><div class="xr-in"><ul><li>Supporting the Creative Director across branding, creative direction and content production.</li><li>Conducting visual research and assisting with creative development.</li><li>Assisting with project documentation, organisation and internal workflows.</li><li>Supporting campaign preparation and creative deliverables.</li></ul><div class="xr-chips"><span>Branding</span><span>Creative direction</span><span>Content production</span><span>Visual research</span><span>Campaigns</span></div><a class="xr-go" href="https://www.zaraastudios.com/" target="_blank" rel="noopener">Visit zaraastudios.com<i aria-hidden="true">&#8599;</i></a></div></div></li>
+<li class="xr xr-main rv open" style="--d:0.06s"><button class="xr-h" type="button" aria-expanded="true"><span class="xr-y">2026</span><span class="xr-m"><b>UI/UX Design Intern</b><em>SayndTech · Tam Holding Group · Doha, Qatar</em></span><span class="xr-p">Sept to Nov 2026 · 360 hours</span><i class="xr-t" aria-hidden="true"></i></button><div class="xr-b"><div class="xr-in"><ul><li>Designed mobile and web application interfaces for companies across the group.</li><li>Created wireframes and high-fidelity Figma prototypes from business requirements.</li><li>Designed responsive corporate websites in English and Arabic.</li><li>Developed and refined front-end interfaces for the companies&#39; live websites.</li><li>Supported corporate websites and admin dashboards, defining their structure and functional requirements.</li><li>Prepared professional presentations, proposals and business materials, including a company profile and business cards.</li><li>Worked with developers and business teams to understand requirements and turn them into clear designs.</li></ul><div class="xr-chips"><span>Figma</span><span>Front-end</span><span>Bilingual websites</span><span>Dashboards</span><span>Brand materials</span></div><div class="xr-cos" id="xrCos"></div><a class="xr-go" href="#internship">See the work from this role<i aria-hidden="true">&rarr;</i></a></div></div></li>
+<li class="xr rv" style="--d:0.12s"><button class="xr-h" type="button" aria-expanded="false"><span class="xr-y">2024</span><span class="xr-m"><b>Writing Centre Mentor</b><em>University Students · Doha, Qatar</em></span><span class="xr-p">2024 to 2025</span><i class="xr-t" aria-hidden="true"></i></button><div class="xr-b"><div class="xr-in"><ul><li>Support students in developing academic writing skills through one-on-one consultations.</li><li>Provide guidance on structure, clarity and citation practices to improve written communication.</li><li>Assist in organizing and delivering writing workshops to enhance students&#39; academic performance and confidence.</li><li>Offer constructive feedback on drafts to help students refine their ideas and strengthen overall writing quality.</li></ul></div></div></li>
+<li class="xr rv" style="--d:0.18s"><button class="xr-h" type="button" aria-expanded="false"><span class="xr-y">2024</span><span class="xr-m"><b>Tutor</b><em>Family Business, University Students · Doha, Qatar</em></span><span class="xr-p">2024 to 2025</span><i class="xr-t" aria-hidden="true"></i></button><div class="xr-b"><div class="xr-in"><ul><li>Provided homework assistance using specific curriculum and materials.</li><li>Supported students with clear communication and personalized feedback to enhance learning outcomes.</li><li>Provided one-on-one tutoring sessions, tailoring instruction to each student&#39;s needs while promoting independent learning skills.</li><li>Supported students with helpful study habits and exam strategies.</li></ul></div></div></li>
+<li class="xr rv" style="--d:0.24s"><button class="xr-h" type="button" aria-expanded="false"><span class="xr-y">2022</span><span class="xr-m"><b>Volunteer</b><em>University of Doha for Science and Technology · Doha, Qatar</em></span><span class="xr-p">2022 to 2024</span><i class="xr-t" aria-hidden="true"></i></button><div class="xr-b"><div class="xr-in"><ul><li>Supported the organization and delivery of successful community events at UDST.</li><li>Collaborated with staff and volunteers to plan engaging programs and ensure smooth operations.</li><li>Strengthened communication and coordination among service providers to deliver essential support.</li><li>Contributed ideas during meetings to improve event management and participant experience.</li></ul></div></div></li>
       </ol>
     </div>
   </section>
@@ -1978,61 +2483,76 @@ html.js .tl5-c.rv.in:hover{transform:translateY(-6px);transition-delay:0s}
   <section class="skb sec-sw" id="skills">
     <div class="wrap">
       <div class="bento">
-        <div class="bt bt-title t-wine rv"><span class="lab">03 / Skills</span><b class="bt-word" aria-hidden="true">Skills</b><h2>What I <span class="ital">work with</span></h2><p>Twenty-seven tools and languages across six disciplines, from the interface to the database and the tests that hold it together.</p></div>
+        <div class="bt bt-title t-wine rv"><span class="lab">Toolkit</span><b class="bt-word" aria-hidden="true">Skills</b><h2>What I <span class="ital">work with</span></h2><p>Twenty-seven tools and languages across six disciplines, from the interface to the database and the tests that hold it together.</p></div>
         <div class="bt bt-fe t-esp rv"><div class="bt-h"><em>01</em><span>4 tools</span></div><h3>Front-End Development</h3><p>Interfaces people use</p><ul><li><i><img src="logos/html.png" alt=""></i>HTML</li><li><i><img src="logos/css.png" alt=""></i>CSS</li><li><i><img src="logos/javascript.png" alt=""></i>JavaScript</li><li><i><img src="logos/react.png" alt=""></i>React Native</li></ul></div><div class="bt bt-be t-coc rv"><div class="bt-h"><em>02</em><span>5 tools</span></div><h3>Back-End Development</h3><p>Servers and APIs</p><ul><li><i><img src="logos/python.png" alt=""></i>Python</li><li><i><img src="logos/flask.png" alt=""></i>Flask</li><li><i><img src="logos/fastapi.png" alt=""></i>FastAPI</li><li><i><img src="logos/nodejs.png" alt=""></i>Node.js</li><li><i><img src="logos/rest-api.png" alt=""></i>REST APIs</li></ul></div><div class="bt bt-db t-esp rv"><div class="bt-h"><em>03</em><span>5 tools</span></div><h3>Database Management</h3><p>Storing data well</p><ul><li><i><img src="logos/postgresql.png" alt=""></i>PostgreSQL</li><li><i><img src="logos/sqlalchemy.png" alt=""></i>SQLAlchemy</li><li><i><img src="logos/firebase.png" alt=""></i>Firebase</li><li><i><img src="logos/database-design.png" alt=""></i>Database Design</li><li><i><img src="logos/crud.png" alt=""></i>CRUD Operations</li></ul></div><div class="bt bt-ux t-wine rv"><div class="bt-h"><em>04</em><span>5 tools</span></div><h3>UI/UX Design</h3><p>From flow to prototype</p><ul><li><i><img src="logos/figma.png" alt=""></i>Figma</li><li><i><img src="logos/wireframing.png" alt=""></i>Wireframing</li><li><i><img src="logos/prototyping.png" alt=""></i>Prototyping</li><li><i><img src="logos/user-flow.png" alt=""></i>User Flows</li><li><i><img src="logos/responsive.png" alt=""></i>Responsive Design</li></ul></div><div class="bt bt-da t-coc rv"><div class="bt-h"><em>05</em><span>3 tools</span></div><h3>Data and Analytics</h3><p>Turning data into insight</p><ul><li><i><img src="logos/powerbi.png" alt=""></i>Power BI</li><li><i><img src="logos/data-viz.png" alt=""></i>Data Visualization</li><li><i><img src="logos/data-analysis.png" alt=""></i>Data Analysis</li></ul></div><div class="bt bt-dt t-esp rv"><div class="bt-h"><em>06</em><span>5 tools</span></div><h3>Development Tools and Testing</h3><p>Shipping with confidence</p><ul><li><i><img src="logos/git.png" alt=""></i>Git</li><li><i><img src="logos/github.png" alt=""></i>GitHub</li><li><i><img src="logos/vscode.png" alt=""></i>VS Code</li><li><i><img src="logos/junit.png" alt=""></i>JUnit</li><li><i><img src="logos/jmeter.png" alt=""></i>JMeter</li></ul></div>
       </div>
     </div>
   </section>
 
-  <section class="certsec sec-sw tx tx-l" id="certificates">
+  <section class="certsec sec-sw tx tx-l" id="recognition">
     <div class="wrap">
-      <div class="certs">
-        <div class="certs-h rv"><span class="lab">04 / Certificates</span><h3 class="sh">Certificates <span class="ital">and awards</span></h3></div>
+      <div class="rec-h"><span class="lab rv">06 / Recognition &amp; Credentials</span><h2 class="rv">Milestones <span class="ital">along the way.</span></h2></div>
+      <ol class="aw">
+        <li class="rv"><a class="aw-a" href="#p-stocast" data-ch="ch-2"><span class="aw-y">Feb 2026</span><b>UHUB Entrepreneurship Award</b><span class="aw-p">Received with the Stocast team for the project&#39;s entrepreneurial potential.</span><span class="aw-go">Read the story<i aria-hidden="true">&rarr;</i></span></a></li>
+        <li class="rv" style="--d:.06s"><a class="aw-a" href="#p-stocast" data-ch="ch-5"><span class="aw-y">May 2026</span><b>UDST Student Symposium</b><span class="aw-p">Presented Stocast to industry professionals; nominated for first place in the capstone presentations.</span><span class="aw-go">Read the story<i aria-hidden="true">&rarr;</i></span></a></li>
+        <li class="rv" style="--d:.12s"><a class="aw-a" href="#p-stocast" data-ch="ch-3"><span class="aw-y">2026</span><b>Web Summit delegate</b><span class="aw-p">Attended Web Summit as a delegate.</span><span class="aw-go">Read the story<i aria-hidden="true">&rarr;</i></span></a></li>
+      </ol>
+      <div class="certs" id="certificates">
         <div class="cgrid" id="cgrid"></div>
       </div>
-      <div class="about-cta rv"><a class="btn" href="#work" data-sec="work">See the work</a><a class="btn ghost" href="#contact" data-sec="contact">Get in touch</a></div>
     </div>
   </section>
 
   <div class="mq tx tx-b" aria-hidden="true"><div class="mq-t" id="mq"></div></div>
 
-  <section class="work tx tx-l" id="work">
-    <div class="wrap">
-      <div class="wk2">
-        <div class="wk2-l"><span class="lab rv">05 / Selected work</span><h2 class="rv">Ideas brought <span class="ital">to life.</span></h2></div>
-        <div class="wk2-r rv" style="--d:.12s"><span class="wk2-yr">2024 to 2026</span><p>A collection of individual and collaborative projects developed throughout my university journey.</p></div>
-      </div>
-      <div id="workList"></div>
-    </div>
-  </section>
-
-  <section class="isec tx tx-l" id="showcase">
-    <div class="wrap">
-      <div class="sec-h">
-        <div><span class="lab rv">06 / Internship showcase</span><h2 class="rv" style="margin-top:22px">From university projects <span class="ital">to real-world design.</span></h2></div>
-      </div>
-      <a class="feat tx tx-d dark rv" href="#internship"><div class="feat-t"><span class="lab">Internship · Tam Holding Group</span><h4>SayndTech</h4><p class="feat-sub">UI/UX Design Intern</p><p>I applied what I learned at university to real business requirements, designing mobile apps, corporate websites, admin dashboards and brand materials across Tam Holding Group&#39;s companies.</p><ul class="feat-f"><li><em>Role</em>UI/UX Design Intern</li><li><em>Period</em>September to November 2026</li><li><em>Areas</em>Apps, websites, dashboards and branding</li></ul><span class="btn">Explore the internship</span></div><div class="feat-p"><img class="feat-img" src="internship3.webp" alt="Shayma beside the SayndTech sign at Tam Holding Group" loading="lazy"></div></a>
-    </div>
-  </section>
-
-  <section class="isec tx tx-l" id="freelance">
-    <div class="wrap">
-      <div class="sec-h">
-        <div><span class="lab rv">07 / Freelancing</span><h2 class="rv" style="margin-top:22px">Independent work, <span class="ital">from brand to build.</span></h2></div>
-      </div>
-      <a class="feat tx tx-d dark rv" href="#p-salmawael"><div class="feat-t"><span class="lab">Freelance · Logo, visual identity and website</span><h4>Salma Wael</h4><p class="feat-sub">E-Portfolio</p><p>A personal e-portfolio for a Mechanical Engineering student at UDST. I created her logo and visual identity, then designed and built the website around them.</p><ul class="feat-f"><li><em>Client</em>Salma Wael</li><li><em>Scope</em>Logo, visual identity, UI/UX and front-end</li><li><em>Status</em>Live and public</li></ul><span class="btn">View the project</span></div><div class="feat-p fl-p"><img class="feat-img" src="salma/hero.webp" alt="Salma Wael's e-portfolio home page" loading="lazy"></div></a>
-    </div>
-  </section>
 
   <section class="contact tx tx-b dark" id="contact">
-    <div class="wrap ct2">
-      <div class="ct2-h"><span class="lab rv">08 / Contact</span>
-      <h2 class="rv">Let's build something that <span class="ital">connects.</span></h2>
-      <p class="rv">Have a project in mind, an opportunity to discuss or simply want to connect? I&#39;d love to hear from you.</p><a class="btn cvbtn rv" id="cvbtn" href="#contact" data-cv=""><span>View my CV</span><i aria-hidden="true">&#8599;</i></a></div>
-      <div class="crows rv" id="crows"></div>
+    <div class="wrap">
+      <div class="ct6">
+        <div class="ct6-top">
+          <div class="ct6-h"><span class="lab rv">07 / Contact</span><p class="ct4-k rv">Have a project in mind?</p><h2 class="rv">Let&#39;s create something <span class="ital">worth remembering.</span></h2></div>
+          <div class="ct6-r rv">
+            <p>I&#39;m available for freelance projects, collaborations and professional opportunities.</p>
+            <div class="ct6-btns"><a class="btn ct5-go" id="talkBtn" href="mailto:shmariey11@gmail.com" target="_blank" rel="noopener">Get in touch<i aria-hidden="true">&#8599;</i></a><a class="btn ghost ct6-cv" id="cvbtn" href="#contact" data-cv=""><span>View my CV</span><i aria-hidden="true">&#8599;</i></a></div>
+            <p class="ct6-loc"><em>Based in</em>Doha, Qatar</p>
+          </div>
+        </div>
+        <div class="cc cc4 rv" id="crows"></div>
+        <form class="enq2 rv" id="enq" novalidate>
+          <div class="eq-side">
+            <span class="lab">Project enquiry</span>
+            <h3>Tell me about <span class="ital">your project.</span></h3>
+            <p>Have a project in mind? Share a few details.</p>
+            <ol class="eq-steps">
+              <li><em>01</em><span>Send a few details about your idea.</span></li>
+              <li><em>02</em><span>I reply by email to talk it through.</span></li>
+              <li><em>03</em><span>We shape the scope and get started.</span></li>
+            </ol>
+          </div>
+          <div class="eq-main">
+            <div class="fld eq-svc"><span>Service required <i>*</i></span>
+              <div class="svc-chips" role="radiogroup" aria-label="Service required">
+                <label><input type="radio" name="service" value="uiux"><b>UI/UX design</b></label>
+                <label><input type="radio" name="service" value="web"><b>Website design &amp; development</b></label>
+                <label><input type="radio" name="service" value="brand"><b>Branding &amp; visual design</b></label>
+                <label><input type="radio" name="service" value="digital"><b>Digital solutions</b></label>
+                <label><input type="radio" name="service" value="other"><b>Something else</b></label>
+              </div>
+            </div>
+            <div class="eq-g">
+              <label class="fld"><span>Name <i>*</i></span><input name="name" type="text" autocomplete="name" required placeholder="Your name"></label>
+              <label class="fld"><span>Email address <i>*</i></span><input name="email" type="email" autocomplete="email" required placeholder="you@company.com"></label>
+              <label class="fld"><span>Company / Business</span><input name="company" type="text" autocomplete="organization" placeholder="Optional"></label>
+              <label class="fld"><span>Estimated budget <em>(optional)</em></span><input name="budget" type="text" placeholder="For example, QAR 5,000 to 8,000"></label>
+              <label class="fld eq-full"><span>Project description <i>*</i></span><textarea name="message" rows="4" required placeholder="What would you like to create, who is it for and when do you need it?"></textarea></label>
+            </div>
+            <div class="enq-f"><button class="btn" type="submit">Send enquiry<i aria-hidden="true">&#8599;</i></button><p class="enq-s" id="enqStatus" role="status" aria-live="polite"></p></div>
+          </div>
+        </form>
+      </div>
     </div>
   </section>
-  <footer class="foot tx tx-d dark"><div class="wrap foot-in"><img src="mono-cream.webp" alt=""><span>© 2026 Shayma Mariey</span><div class="socials" id="socials"></div><a href="#top" data-sec="top">Back to top</a></div></footer>
+  <footer class="foot tx tx-d dark"><div class="wrap foot-in"><img src="mono-cream.webp" alt=""><span>© 2026 Shayma Mariey · Multidisciplinary Digital Designer</span><div class="socials" id="socials"></div><a href="#top" data-sec="top">Back to top</a></div></footer>
 </div>
 
 <main id="project" tabindex="-1"></main>
@@ -2046,10 +2566,18 @@ html.js .tl5-c.rv.in:hover{transform:translateY(-6px);transition-delay:0s}
 <script>
 (function(){
 'use strict';
-var CONTACT={email:'shmariey11@gmail.com',phone:'+974 33844101',place:'Doha, Qatar',cv:'cv/Shayma-Mariey-CV.pdf',github:'https://github.com/shay11m',
+var CONTACT={email:'shmariey11@gmail.com',phone:'+974 33844101',whatsapp:'97433844101',place:'Doha, Qatar',cv:'cv/Shayma-Mariey-CV.pdf',github:'https://github.com/shaymae112',githubUser:'shaymae112',
   linkedin:'https://www.linkedin.com/in/shayma-mariey-9653a5322/'};
+/* Enquiry form: leave FORM_ENDPOINT empty and the form opens the visitor's email app with the enquiry written out.
+   To receive enquiries without the email app, create a free form at formspree.io and paste its endpoint here, e.g. 'https://formspree.io/f/abcdwxyz'. */
+var FORM_ENDPOINT='https://formspree.io/f/mbgyjwjl';
+/* Testimonials: add genuine ones only, e.g. {q:'Their words.',n:'Name',r:'Role, Company'} */
+var TESTIMONIALS=[];
+function GMAIL(su,body){return 'https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(CONTACT.email)+(su?'&su='+encodeURIComponent(su):'')+(body?'&body='+encodeURIComponent(body):'')}
+var WA_URL='https://wa.me/'+CONTACT.whatsapp+'?text='+encodeURIComponent('Hi Shayma, I found your portfolio and would like to talk about a project.');
 var LI_URL=CONTACT.linkedin||'https://www.linkedin.com/search/results/people/?keywords=Shayma%20Mariey';
 var ICON={
+ wa:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.2-3.6A8.3 8.3 0 1112 20.3a8.3 8.3 0 01-4.2-1.1z"/><path d="M9.2 8.6c.2-.5.6-.5.9-.5l.5.1.7 1.7c.1.2 0 .4-.1.6l-.5.6c.5 1 1.3 1.8 2.3 2.3l.6-.5c.2-.1.4-.2.6-.1l1.7.7v.5c0 .4-.2.8-.6 1-.6.3-1.4.4-2.3 0a7.6 7.6 0 01-4-4c-.4-.9-.3-1.7.2-2.4z"/></svg>',
  mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6l8.5 6.5L20.5 6"/></svg>',
  linkedin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M8 10.5V16.5"/><circle cx="8" cy="7.6" r=".4" fill="currentColor"/><path d="M11.5 16.5v-6M11.5 13.2c0-1.6 1-2.8 2.5-2.8s2.3 1 2.3 2.6v3.5"/></svg>',
  phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4.2-2.1 1.3a11 11 0 005.3 5.3l1.3-2.1 4.2 1.6V17a2 2 0 01-2 2A15.5 15.5 0 013 5.5a2 2 0 012-2z"/></svg>',
@@ -2484,19 +3012,61 @@ function coverHTML(p){
   else inner='<div class="ty"><img src="mono-cream.webp" alt=""><div><b>'+esc(p.title)+'</b></div></div>';
   return '<div class="cover bg-'+c.bg+'">'+inner+'</div>';
 }
+var CARD={
+ stocast:{role:'UI design, front-end and back-end',tools:['Figma','UI/UX','Full-stack','NLP']},
+ vibefit:{role:'Planning, design and front-end (solo)',tools:['HTML','CSS','JavaScript']},
+ babybites:{role:'UI/UX design and prototype',tools:['Figma','React Native','Firebase']},
+ fitmart:{role:'Back-end development',tools:['Spring Boot','Flutter','Feature flags']},
+ budgetwise:{role:'Low-fidelity prototyping and usability testing',tools:['Figma','Wireframing','Eye-tracking']},
+ parkwise:{role:'Team project, group of three',tools:['Figma','Flask','PostgreSQL','REST APIs']},
+ honeybee:{role:'Analysis, forecasting and dashboard (solo)',tools:['Python','Power BI','DAX']},
+ salmawael:{role:'Logo, visual identity, UI/UX and front-end',tools:['Branding','UI/UX','Front-end']},
+ yahya:{role:'Visual identity, logo and UI/UX design',tools:['Logo','Web design','Print']},
+ tamholding:{role:'Website design, front-end and requirements',tools:['Bilingual','Front-end','Dashboard']},
+ sayndtech:{role:'Website, dashboard and company profile',tools:['Bilingual','UI/UX','Canva']},
+ tamelite:{role:'Membership materials and app screenshots',tools:['App','Website','Web app']},
+ wezan:{role:'Payment requirements and presentation',tools:['Bilingual','Mobile app']},
+ cleany:{role:'App workflows and admin controls',tools:['UX flows','Dashboard']},
+ zayam:{role:'Website refinement',tools:['UI/UX','Content structure']},
+ tamre:{role:'Website design, front-end and requirements',tools:['Bilingual','Front-end','Dashboard']},
+ kafaat:{role:'Website design and documentation',tools:['Bilingual','UI/UX']}
+};
 function cardHTML(p,d,o){
   o=o||{};
-  return '<a class="card rv" style="--d:'+d+'s" href="#p-'+p.id+'"><div>'+coverHTML(p)+'</div><div class="cmeta cm2"><div class="cm2-t"><h4>'+esc(o.title||p.title)+'</h4><span class="lab">'+esc(o.cat||p.csub||p.cat)+'</span></div><span class="cbtn">View project<i aria-hidden="true">&rarr;</i></span></div></a>';
+  if(o.plain)return '<a class="card rv" style="--d:'+d+'s" href="#p-'+p.id+'"><div>'+coverHTML(p)+'</div><div class="cmeta cm2"><div class="cm2-t"><h4>'+esc(p.title)+'</h4><span class="lab">'+esc(p.csub||p.cat)+'</span></div><span class="cbtn">View project<i aria-hidden="true">&rarr;</i></span></div></a>';
+  var c=CARD[p.id]||{};
+  return '<a class="card rv" style="--d:'+d+'s" href="#p-'+p.id+'"><div>'+coverHTML(p)+'</div><div class="cmeta cm3"><span class="lab">'+esc(o.cat||p.csub||p.cat)+'</span><h4>'+esc(o.title||p.title)+'</h4><p class="c-d">'+esc(o.tagline||p.tagline||'')+'</p>'
+   +(c.role?'<p class="c-r"><b>My role</b>'+esc(c.role)+'</p>':'')
+   +(c.tools?'<ul class="c-t">'+c.tools.map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul>':'')
+   +'<span class="cbtn">'+(BRIEF[p.id]?'View case study':'View project')+'<i aria-hidden="true">&rarr;</i></span></div></a>';
 }
 function renderWork(){
   var s=byId.stocast,uni=P.filter(function(p){return p.grp==='uni'});
-  var out='<div class="grp"><div class="grp-h rv"><h3>Graduation project</h3><span class="lab">UDST capstone</span></div>'+
-  '<a class="feat tx tx-d dark rv" href="#p-stocast"><div class="feat-t"><span class="lab">01 · Graduation capstone · Web platform</span><h4>Stocast</h4><p class="feat-sub">AI-Powered Stock Forecasting Platform</p><p>'+esc(s.tagline)+'</p><ul class="feat-f"><li><em>Recognition</em>UHUB Entrepreneurship Award</li><li><em>Presented at</em>2026 UDST Student Symposium</li><li><em>Team</em>Eight students, Sept 2025 to May 2026</li></ul><span class="btn">View the project</span></div><div class="feat-p"><img class="feat-img" src="stocast-front.webp" alt="Shayma presenting the Stocast poster at the UDST Student Symposium" loading="lazy"></div></a></div>';
-  out+='<div class="grp"><div class="grp-h rv"><h3>University projects</h3><span class="lab">'+uni.length+' projects</span></div><div class="grid uni">'+uni.map(function(p,i){return cardHTML(p,i*.08)}).join('')+'</div></div>';
-  if(0)out+='<div class="grp"><div class="grp-h rv"><h3>Internship</h3><span class="lab">Tam Holding Group</span></div>'+
-  '<a class="ipv tx tx-d dark rv" href="#internship"><div class="ipv-t"><div><span class="lab">UI/UX Design Intern, Sept to Nov 2026</span><h4 style="margin-top:22px">Internship work</h4><p>Mobile apps, corporate websites including SayndTech, and a web app across Tam Holding Group\'s companies. See every project in one place.</p></div><span class="btn" style="align-self:flex-start">View all internship work</span></div>'+
-  '<div class="ipv-m"><img class="ipv-photo" src="internship3.webp" alt="Shayma beside the SayndTech sign at Tam Holding Group" loading="lazy"></div></a></div>';
+  var out='';
+  out+='<div class="grp" id="g-pro"><div class="grp-h rv"><h3>Professional</h3><span class="lab">Tam Holding Group · SayndTech</span></div>'
+   +'<a class="feat tx tx-d dark rv" href="#internship"><div class="feat-t"><span class="lab">Internship · Tam Holding Group</span><h4>SayndTech</h4><p class="feat-sub">UI/UX Design Intern</p><p>I applied what I learned at university to real business requirements, designing mobile apps, corporate websites, admin dashboards and brand materials across Tam Holding Group&#39;s companies.</p><ul class="feat-f"><li><em>Role</em>UI/UX Design Intern</li><li><em>Period</em>September to November 2026</li><li><em>Areas</em>Apps, websites, dashboards and branding</li></ul><span class="btn">Explore the internship</span></div><div class="feat-p"><img class="feat-img" src="internship3.webp" alt="Shayma beside the SayndTech sign at Tam Holding Group" loading="lazy"></div></a></div>';
+  out+='<div class="grp" id="g-ind"><div class="grp-h rv"><h3>Selected projects</h3><span class="lab">University and independent</span></div>'
+   +'<a class="feat tx tx-d dark rv" href="#p-stocast"><div class="feat-t"><span class="lab">01 · Graduation capstone · Web platform</span><h4>Stocast</h4><p class="feat-sub">AI-Powered Stock Forecasting Platform</p><p>'+esc(s.tagline)+'</p><ul class="feat-f"><li><em>Recognition</em>UHUB Entrepreneurship Award</li><li><em>Presented at</em>2026 UDST Student Symposium</li><li><em>Team</em>Eight students, Sept 2025 to May 2026</li></ul><span class="btn">View the project</span></div><div class="feat-p"><img class="feat-img" src="stocast-front.webp" alt="Shayma presenting the Stocast poster at the UDST Student Symposium" loading="lazy"></div></a>'
+   +'<div class="grid uni">'+uni.map(function(p,i){return cardHTML(p,i*.08,{plain:true})}).join('')+'</div></div>';
+  out+='<div class="grp" id="g-client"><div class="grp-h rv"><h3>Client work</h3><span class="lab">Freelance and commissioned</span></div>'
+   +'<a class="feat tx tx-d dark rv" href="#p-salmawael"><div class="feat-t"><span class="lab">Freelance · Logo, visual identity and website</span><h4>Salma Wael</h4><p class="feat-sub">E-Portfolio</p><p>A personal e-portfolio for a Mechanical Engineering student at UDST. I created her logo and visual identity, then designed and built the website around them.</p><ul class="feat-f"><li><em>Client</em>Salma Wael</li><li><em>Scope</em>Logo, visual identity, UI/UX and front-end</li><li><em>Status</em>Live and public</li></ul><span class="btn">View the project</span></div><div class="feat-p fl-p"><img class="feat-img" src="salma/hero.webp" alt="Salma Wael\'s e-portfolio home page" loading="lazy"></div></a>'
+   +'<a class="nextp rv" href="#contact" data-sec="contact"><span class="np-l"><span class="lab">Your project</span><b>Could be <span class="ital">next.</span></b></span><span class="np-r"><span class="next-p">Websites, brands and interfaces for businesses and professionals. Tell me what you have in mind and we can shape it together.</span><span class="cbtn">Let&#39;s connect<i aria-hidden="true">&rarr;</i></span></span></a></div>';
   document.getElementById('workList').innerHTML=out;
+}
+function initServices(){
+  var root=document.getElementById('sx');if(!root)return;
+  var tabs=[].slice.call(root.querySelectorAll('.sx-t')),RMq=matchMedia('(prefers-reduced-motion: reduce)').matches,timer=null,cur=0,held=false,seen=false,DUR=6500;
+  function show(n,focus){cur=(n+tabs.length)%tabs.length;tabs.forEach(function(t,i){var on=i===cur,pn=document.getElementById(t.getAttribute('aria-controls'));t.classList.toggle('on',on);t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1;pn.hidden=!on;pn.classList.toggle('on',on)});if(focus)tabs[cur].focus();restart()}
+  function restart(){clearTimeout(timer);root.classList.remove('run');void root.offsetWidth;if(RMq||held||!seen)return;root.classList.add('run');timer=setTimeout(function(){show(cur+1)},DUR)}
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){held=true;show(i)});
+    t.addEventListener('mouseenter',function(){if(matchMedia('(hover:hover)').matches){held=true;if(i!==cur)show(i)}});
+    t.addEventListener('keydown',function(e){var k=e.key;if(k==='ArrowDown'||k==='ArrowRight'){e.preventDefault();held=true;show(cur+1,true)}else if(k==='ArrowUp'||k==='ArrowLeft'){e.preventDefault();held=true;show(cur-1,true)}});
+  });
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){es.forEach(function(e){seen=e.isIntersecting;restart()})},{threshold:.35}).observe(root);
+  var stage=root.querySelector('.sx-stage');
+  if(!RMq&&matchMedia('(hover:hover)').matches)stage.addEventListener('mousemove',function(e){var r=stage.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;stage.style.setProperty('--rx',(-y*4).toFixed(2)+'deg');stage.style.setProperty('--ry',(x*5).toFixed(2)+'deg')});
+  stage.addEventListener('mouseleave',function(){stage.style.setProperty('--rx','0deg');stage.style.setProperty('--ry','0deg')});
 }
 function pageHead(back,backLbl,tag,title,tl,meta,logo){
   var m=meta.map(function(x){return '<div><span class="lab">'+esc(x[0])+'</span>'+(x[2]?'<a href="'+x[2]+'" target="_blank" rel="noopener">'+esc(x[1])+'</a>':'<span>'+esc(x[1])+'</span>')+'</div>'}).join('');
@@ -2508,7 +3078,7 @@ function pageHead(back,backLbl,tag,title,tl,meta,logo){
 var ARR='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>';
 function visitHTML(p){if(!p.links||!p.links.length)return '';return '<div class="vs2">'+p.links.map(function(l){var d=l.url.replace(/^https?:\/\//,'').replace(/\/.*$/,'').replace(/^www\./,'');return '<a class="vs2-a" href="'+l.url+'" target="_blank" rel="noopener"><span class="vs2-k">Visit the live site</span><b>'+esc(d)+'</b><i>'+ARR+'</i></a>'}).join('')+'</div>'}
 function pager(p){var n=P.length,pr=P[(p.i-1+n)%n],nx=P[(p.i+1)%n];return '<nav class="pager tx tx-b dark" aria-label="More projects"><div class="wrap pg-in"><a class="pg pg-p" href="#p-'+pr.id+'"><span class="lab">&larr; Previous project</span><b>'+esc(pr.title)+'</b></a><a class="pg pg-n" href="#p-'+nx.id+'"><span class="lab">Next project &rarr;</span><b>'+esc(nx.title)+'</b></a></div></nav>'}
-function foot(href,lbl){return '<footer class="foot tx tx-d dark"><div class="wrap foot-in"><img src="mono-cream.webp" alt=""><span>© 2026 Shayma Mariey</span><a href="'+href+'">'+lbl+'</a></div></footer>'}
+function foot(href,lbl){return '<footer class="foot tx tx-d dark"><div class="wrap foot-in"><img src="mono-cream.webp" alt=""><span>© 2026 Shayma Mariey · Multidisciplinary Digital Designer</span><a href="'+href+'">'+lbl+'</a></div></footer>'}
 var SHOWS=[];
 var ARW='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>';
 function showHTML(o){
@@ -2598,7 +3168,7 @@ function storyHTML(p){
   var J=[['ch-1','21 Sep to 4 Dec 2025','Capstone 1 (Practicum)','Athynos proposal'],['ch-2','1 Feb 2026','Award','UHUB Entrepreneurship Award'],['ch-3','2026','Delegates','Web Summit'],['ch-4','11 Jan to 14 May 2026','Capstone 2','Stocast'],['ch-5','14 May 2026','Showcase','UDST Student Symposium']];
   var TOOLS=[['Visual Studio Code','Code editor'],['GitHub','Version control'],['Node.js and Express','Web server'],['MongoDB Atlas','Database'],['Yahoo Finance','Market data'],['Prophet','Forecasting model'],['AI forecasting engine','Price predictions'],['NLP integration','News sentiment'],['ESG metrics','Sustainability scores'],['Figma','UI design'],['Claude','AI assistant'],['ChatGPT','AI assistant'],['Excel','Data and analysis'],['Canva','Presentations']];
   var h='<section class="sx-hero sx3 tx tx-d dark"><div class="wrap">'
-   +'<a class="back" href="#work">&larr; All projects</a>'
+   +'<a class="back" href="#work">&larr; Selected work</a>'
    +'<span class="lab pfade" style="display:block">Graduation project · UDST capstone 2025 to 2026</span>'
    +'<div class="ph-g has-logo"><div class="ph-l"><h1 class="sx-title"><span class="ml pin"><span>Stocast</span></span></h1></div><div class="ph-logo2 pfade"><img src="clients/mono/udst.png" alt="University of Doha for Science and Technology logo"></div></div>'
    +'<p class="sx-tl pfade">AI-powered stock forecasting with ESG insights using NLP. A capstone that began as Athynos and grew into Stocast.</p>'
@@ -2673,6 +3243,21 @@ function stageHTML(p){var st=p.stage||{};var c=p.cover,src=c.hero||c.fill||c.img
   var fig=st.phones?'<figure class="stage-f stage-ph">'+st.phones.map(function(f,i){return '<img src="'+f+'" alt="'+(i==2?esc(p.title)+' app screens':'')+'" style="--i:'+i+'">'}).join('')+'</figure>':'<figure class="stage-f"><img src="'+src+'" alt="'+esc(p.title)+' app screens"></figure>';
   return '<section class="stage stage-'+p.id+'"><div class="wrap"><div class="stage-h"><span class="lab">App showcase</span><p>'+esc(st.t||'')+'</p></div>'+fig+'<div class="stage-cue" aria-hidden="true"><span>Scroll to the overview</span><i></i></div></div></section>';
 }
+var BRIEF={
+ stocast:['Stock prices, market news and ESG information usually sit in separate places, which makes it hard to see the full picture before investing.','Bring real-time stock data, news sentiment, AI forecasts and ESG insights together in one clear platform.','Designed the user interface and prototypes in Figma, and helped code the front-end and back-end.','Began as Athynos with a team of eight. I focused the interface on presenting complex financial information clearly, then helped connect it to the data processing and forecasting.','Presented at the 2026 UDST Student Symposium, received the UHUB Entrepreneurship Award and was nominated for first place in the capstone presentations.'],
+ vibefit:['Turn what I had learned in class into a complete, real-world website.','A responsive, multi-page fitness site with clear navigation, product displays and a working subscription form.','Individual project: planning, design and front-end development.','Low-fidelity wireframes to plan the structure and layout, then built with HTML, CSS Grid, Flexbox and JavaScript, including form validation.','A fully responsive website, and my foundation in layouts, accessibility and client-side validation.'],
+ babybites:['Parents of babies aged 6 to 12 months must work out which foods are safe and right for their baby, with answers scattered across books, websites and social media.','Personalised, stage-based feeding guidance in one calm app, on both iOS and Android.','UI/UX design and the prototype.','Designed 12 screens and a side menu in Figma around a five-tab navigation. The app was built in React Native with Expo and Firebase.','A cross-platform app with stage-based recipes, an ingredient safety checker, a recipe saver and a weekly meal planner.'],
+ fitmart:['Deliver a complete shopping journey that can be offered as different product versions.','An e-commerce app covering everything from finding a product to tracking the order, with features that can be switched on or off.','Back-end development with Spring Boot, in a team of three.','Built the back-end and RESTful services, connected them to the Flutter front-end, and helped turn the app into a software product line with Mobioos Forge and Flagsmith feature flags.','Basic, Standard and Premium versions of one app, with features toggled at runtime.'],
+ budgetwise:['Students budget for the ticket and forget the rest, so more than half still overspend on events.','Show the full cost of an event, and its effect on the month\'s budget, before a student commits.','Low-fidelity prototyping and usability testing, in a group of five.','Eight hand-drawn wireframes, then a Wizard of Oz usability test with five students, followed by eye-tracking.','Early testing surfaced the problems that mattered most, such as an unlabelled spending category, before any visual design.'],
+ parkwise:['Students and staff at UDST struggle to find parking, which makes them late and frustrated.','Let people see and reserve spaces before they arrive, and help administrators enforce the rules fairly.','Team project, built by a group of three.','Figma wireframes, then five Flask microservices talking through REST APIs over a PostgreSQL database, with every endpoint tested in Postman.','A working reservation system with payments, violation tracking and separate student and admin roles.'],
+ honeybee:['Concern about US honey bee colonies has grown since Colony Collapse Disorder emerged in 2006.','Understand how colonies changed from 1998 to 2012, and forecast the next three years.','Individual project: analysis, forecasting and dashboard.','Cleaned and explored USDA data in Python, forecast with an ARIMA model, confirmed the trend with a Mann-Kendall test, then built a three-page Power BI dashboard.','Colonies declined significantly, with 2008 the sharpest disruption, while honey prices nearly tripled.'],
+ salmawael:['A Mechanical Engineering student needed a personal brand and a portfolio to present her projects.','A recognisable identity and a responsive e-portfolio, with its own page for each project.','Logo, visual identity, UI/UX design and front-end development.','Designed the SW monogram and identity system, then designed and built the site around an engineering drawing-sheet concept, with motion that respects reduced-motion settings.','A live, public e-portfolio that works on desktop, tablet and phone.'],
+ yahya:['The founder and CEO of TAM Holding Group needed a personal presence that sits naturally beside the group\'s brand.','One personal identity across his website and print.','Visual identity, logo and UI/UX design.','Designed the YN monogram and identity in deep green, ivory and gold, carried it through the website design, then designed a matching two-sided business card.','A live personal website, yahyaabunajem.com, and a business card that share one identity.'],
+ tamholding:['A diversified group needed one platform to present its identity, companies and leadership in two languages.','A professional bilingual corporate website, managed through a central dashboard.','Website design, front-end and requirements.','Refined the structure, navigation and content hierarchy, designed the Group Companies slideshow, and defined the structure and requirements for the admin dashboard.','The live English and Arabic website at tamholdinggroup.com.'],
+ sayndtech:['A creative tech studio needed to communicate its services and projects clearly in two languages.','A bilingual website, an admin dashboard to maintain it and a company profile.','Website design, dashboard requirements and the company profile.','Structured the site, set its visual direction with iridescent pearl textures, defined the dashboard requirements and designed an editable company profile in Canva.','The live website at sayndtech.com, and a refined company profile that remains confidential.']
+};
+function briefHTML(p){var b=BRIEF[p.id];if(!b)return '';var L=['The challenge','The objective','My role','The process','The outcome'];
+  return '<div class="brief rv"><div class="brief-h"><span class="lab">Case study</span><h3>The project <span class="ital">at a glance</span></h3></div><dl class="brief-g">'+b.map(function(t,i){return '<div><dt><em>0'+(i+1)+'</em>'+L[i]+'</dt><dd>'+esc(t)+'</dd></div>'}).join('')+'</dl></div>';}
 function glanceHTML(p){var g=p.glance;if(!g)return '';
   return '<div class="gl">'+(g.c?'<div class="gl-c"><span class="lab">My contribution</span><p>'+esc(g.c)+'</p></div>':'')+'<div class="gl-h"><span class="lab">Highlights</span><ul>'+g.hl.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div></div>';
 }
@@ -2685,8 +3270,8 @@ function ovFig(p){
   return '';
 }
 function renderProject(p){
-  if(p.story){document.getElementById('project').innerHTML=storyHTML(p);return}
-  var h=pageHead(p.int?'#internship':(p.grp==='free'?'#freelance':'#work'),p.int?'Internship work':(p.grp==='free'?'Freelancing':'All projects'),p.tag,p.title,p.tagline,p.meta,p.id==='vibefit'?'vibefit':(p.grp==='uni'||p.grp==='grad'?'udst':p.id));
+  if(p.story){var sh=storyHTML(p),k=sh.indexOf('</section>')+10;document.getElementById('project').innerHTML=sh.slice(0,k)+'<section class="pbody brief-band tx tx-l"><div class="wrap">'+briefHTML(p)+'</div></section>'+sh.slice(k);return}
+  var h=pageHead(p.int?'#internship':'#work',p.int?'Internship work':'Selected work',p.tag,p.title,p.tagline,p.meta,p.id==='vibefit'?'vibefit':(p.grp==='uni'||p.grp==='grad'?'udst':p.id));
   var hero=heroHTML(p);
   if(p.heroFirst){h+=stageHTML(p);hero=''}
   h+='<section class="pbody pb-first tx tx-l"><div class="wrap">';var visited=false;
@@ -2694,8 +3279,8 @@ function renderProject(p){
     if(si===0&&s.lead){
       var ovt='<span class="lab">'+esc(p.ovk||'Overview')+'</span>'+(p.badges?'<div class="badges">'+p.badges.map(function(b){return '<span>'+esc(b)+'</span>'}).join('')+'</div>':'')+'<p class="intro-lead">'+esc(s.p[0])+'</p>'+(s.p.length>1?'<div class="intro-more">'+s.p.slice(1).map(function(t){return '<p>'+esc(t)+'</p>'}).join('')+'</div>':'')+visitHTML(p);visited=true;
       var of=p.heroFirst?'':ovFig(p);
-      if(of){h+='<div class="ovs">'+of+'<div class="ovs-txt rv">'+ovt+glanceHTML(p)+'</div></div>';hero=''}
-      else{h+='<div class="intro rv">'+ovt+(p.heroFirst?glanceHTML(p):'')+'</div>';if(hero)h+='</div></section>'+hero+'<section class="pbody tx tx-l"><div class="wrap">';hero=''}
+      if(of){h+='<div class="ovs">'+of+'<div class="ovs-txt rv">'+ovt+glanceHTML(p)+'</div></div>'+briefHTML(p);hero=''}
+      else{h+='<div class="intro rv">'+ovt+(p.heroFirst?glanceHTML(p):'')+'</div>'+briefHTML(p);if(hero)h+='</div></section>'+hero+'<section class="pbody tx tx-l"><div class="wrap">';hero=''}
       return;
     }
     var b='<div class="prose">';
@@ -2720,14 +3305,14 @@ function renderProject(p){
   (p.figs||[]).forEach(function(f){if(f.show){h+=showHTML({k:f.h,lead:f.lead||'',variant:'chart',auto:4000,items:f.items.map(function(x,i){return {img:x.img,k:(i<9?'0':'')+(i+1)+' / '+(f.items.length<10?'0':'')+f.items.length,t:x.t||'',d:x.cap}})});return}if(f.full){h+='<div class="ffig"><div class="ffig-h rv">'+(f.kick?'<span class="lab">'+esc(f.kick)+'</span>':'')+'<h3>'+esc(f.h)+'</h3>'+(f.lead?'<p>'+esc(f.lead)+'</p>':'')+'</div>'+f.items.map(function(x){return '<figure class="ffig-f rv"><img src="'+x.img+'" alt="'+esc(x.cap)+'" loading="lazy"><figcaption>'+esc(x.cap)+'</figcaption></figure>'}).join('')+'</div>';return}h+='<div class="prow rv"><h3>'+esc(f.h)+'</h3><div class="figs '+(f.gal?'gal':'c'+(f.cols||1))+'">'+f.items.map(function(x){return '<figure class="fig'+(x.wide?' wide':'')+(x.logo?' logo':' fx rv')+(x.cls?' '+x.cls:'')+'"><img src="'+x.img+'" alt="'+esc(x.cap)+'" loading="lazy"><figcaption>'+esc(x.cap)+'</figcaption></figure>'}).join('')+'</div></div>'});
   if(p.links&&p.links.length&&!visited)h+='<div class="visit rv"><span class="lab">Visit the live site</span><div class="vs-list">'+p.links.map(function(l){var d=l.url.replace(/^https?:\/\//,'').replace(/\/.*$/,'').replace(/^www\./,'');return '<a class="vs" href="'+l.url+'" target="_blank" rel="noopener"><span class="vs-k">'+esc(l.label)+'</span><b>'+esc(d)+'</b><i>'+ARR+'</i></a>'}).join('')+'</div></div>';
   h+='</div></section>';
-  h+=pager(p)+foot(p.int?'#internship':(p.grp==='free'?'#freelance':'#work'),p.int?'Internship work':(p.grp==='free'?'Freelancing':'All projects'));
+  h+=pager(p)+foot(p.int?'#internship':'#work',p.int?'Internship work':'Selected work');
   document.getElementById('project').innerHTML=h;
 }
 function blendSections(root){var ss=[].slice.call(root.children).filter(function(e){return e.tagName==='SECTION'||e.tagName==='NAV'});
   ss.forEach(function(e,i){var d=e.classList.contains('dark'),pv=ss[i-1],nx=ss[i+1];
     if(!d||e.classList.contains('ph')||e.classList.contains('pager')||e.classList.contains('sx-hero'))return;if(pv&&pv.classList.contains('sx-hero'))pv=null;if(pv&&!pv.classList.contains('dark'))e.classList.add('fd-t');if(nx&&!nx.classList.contains('dark')&&nx.tagName!=='NAV')e.classList.add('fd-b')})}
 function renderInternship(){
-  var h=pageHead('#work','All work','Tam Holding Group','Internship','',[['Role','UI/UX Design Intern'],['Company','Tam Holding Group, Qatar'],['Period','Sept to Nov 2026'],['Output','Apps, websites, web app']],'tamholding');
+  var h=pageHead('#work','Selected work','SayndTech · Tam Holding Group','Internship','',[['Role','UI/UX Design Intern'],['Company','Tam Holding Group, Qatar'],['Period','Sept to Nov 2026'],['Output','Apps, websites, web app']],'tamholding');
   h+='<section class="pbody tx tx-l"><div class="wrap"><div class="prow rv"><h3>What I did</h3><div class="prose"><div class="itags"><span>Front-end development</span><span>Website design</span><span>UI/UX</span><span>Dashboard design</span><span>Functional requirements</span></div><p class="lead">During my internship at SayndTech, under TAM Holding Group, I contributed to the design, development, structure and refinement of corporate websites, digital platforms and admin dashboards.</p><p>My work involved translating business requirements into structured digital experiences, improving website layouts, organizing content, defining user journeys and specifying interactive functionality. Open a company below to see exactly what I worked on.</p></div></div>'
  +'<aside class="cnote rv"><span class="lab">Confidentiality notice</span><p>The internal dashboards and the SayndTech company profile developed as part of these projects are confidential and cannot be shown or shared publicly, in line with company privacy policies. The website projects are showcased to highlight my contributions and experience.</p></aside>';
   var co=['tamholding','zayam','tamre','sayndtech','kafaat','cleany'];
@@ -2744,15 +3329,12 @@ function renderInternship(){
 function renderContact(){
   (function(){var b=document.getElementById('cvbtn');if(!b)return;if(CONTACT.cv){b.href=CONTACT.cv;b.target='_blank';b.rel='noopener'  }else b.addEventListener('click',function(e){e.preventDefault();b.querySelector('span').textContent='CV coming soon';setTimeout(function(){b.querySelector('span').textContent='View my CV'},1800)})})();
   var rows=[
-   ['Email',CONTACT.email,'mailto:'+CONTACT.email,ICON.mail,CONTACT.email],
+   ['Email',CONTACT.email,GMAIL(),ICON.mail,CONTACT.email,true],
+   ['WhatsApp',CONTACT.phone,WA_URL,ICON.wa,'',true,'Message'],
    ['LinkedIn','Shayma Mariey',LI_URL,ICON.linkedin,'',true],
-   ['GitHub','shay11m',CONTACT.github,ICON.github,'',true],
-   ['Phone',CONTACT.phone,'tel:'+CONTACT.phone.replace(/\s/g,''),ICON.phone,CONTACT.phone],
-   ['Location',CONTACT.place,'',ICON.pin,'']];
+   ['GitHub',CONTACT.githubUser,CONTACT.github,ICON.github,'',true]];
   var h=rows.map(function(r){
-    var v=r[2]?'<a href="'+r[2]+'"'+(r[5]?' target="_blank" rel="noopener"':'')+'><span>'+esc(r[1])+'</span></a>':'<span class="ic"><span>'+esc(r[1])+'</span></span>';
-    var act=r[4]?'<button class="btn ghost" type="button" data-copy="'+esc(r[4])+'">Copy</button>':(r[5]?'<a class="btn ghost" href="'+r[2]+'" target="_blank" rel="noopener">Connect</a>':'');
-    return '<div class="crow"><span class="lab">'+r[0]+'</span><span class="v">'+v+'</span>'+act+'</div>';
+    return '<div class="cc-i'+(r[4]?' has-copy':'')+'"><a class="cc-a" href="'+r[2]+'" target="_blank" rel="noopener"><span class="cc-ic">'+r[3]+'</span><span class="cc-t"><em>'+r[0]+'</em><b>'+esc(r[1])+'</b></span><span class="cc-go" aria-hidden="true">&#8599;</span></a>'+(r[4]?'<button class="cc-copy" type="button" data-copy="'+esc(r[4])+'">Copy</button>':'')+'</div>';
   }).join('');
   var el=document.getElementById('crows');
   el.innerHTML=h;
@@ -2763,10 +3345,52 @@ function renderContact(){
   });
 }
 (function(){
-  var t=['UI/UX design','Figma prototyping','Responsive web design','React Native','Flutter','Spring Boot','HTML and CSS','Firebase','NLP and AI integration'];
+  var t=['UI/UX design','Websites and landing pages','Logo and visual identity','Figma prototyping','Front-end development','Dashboards','Arabic and English','Brand materials','Digital products'];
   var s=t.map(function(x){return '<span>'+x+'</span>'}).join('');
   document.getElementById('mq').innerHTML=s+s;
 })();
+
+function renderTestimonials(){var el=document.getElementById('tst');if(!el)return;
+  if(TESTIMONIALS.length){el.innerHTML='<div class="tst-h"><span class="lab">Kind words</span></div><div class="tst-g">'+TESTIMONIALS.map(function(t){return '<figure class="tq"><blockquote>&ldquo;'+esc(t.q)+'&rdquo;</blockquote><figcaption><b>'+esc(t.n)+'</b>'+esc(t.r||'')+'</figcaption></figure>'}).join('')+'</div>';return}
+  el.innerHTML='<div class="tst-h"><span class="lab">Kind words</span></div><div class="tst-e"><p class="tst-q">Client testimonials will appear here as projects are completed.</p><p>Have we worked together? I would be grateful for a few words about the experience.</p><a class="cbtn" href="mailto:'+CONTACT.email+'?subject='+encodeURIComponent('A testimonial for Shayma')+'">Share a testimonial<i aria-hidden="true">&rarr;</i></a></div>';
+}
+function renderXpLogos(){var el=document.getElementById('xrCos');if(!el)return;
+  el.innerHTML='<span class="lab">Companies I designed for</span><div class="xr-lg">'+['tamholding','zayam','tamre','sayndtech','kafaat','cleany'].map(function(id){return logoTile(id)}).join('')+'</div>';}
+function initEnquiry(){
+  var f=document.getElementById('enq');if(!f)return;var st=document.getElementById('enqStatus');
+  var SV={uiux:'UI/UX design',web:'Website design and development',brand:'Branding and visual design',digital:'Digital solutions',other:'Something else'};
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-svc]');if(!a)return;var v=a.getAttribute('data-svc');if(v&&f.service){var r=f.querySelector('input[name=service][value="'+v+'"]');if(r)r.checked=true}});
+  function bad(el,msg){el.closest('.fld').classList.add('err');el.setAttribute('aria-invalid','true');st.textContent=msg;st.className='enq-s is-err';el.focus();return false}
+  f.addEventListener('input',function(e){var fl=e.target.closest('.fld');if(fl){fl.classList.remove('err');e.target.removeAttribute('aria-invalid')}});
+  f.addEventListener('submit',function(e){e.preventDefault();
+    var d={name:f.name.value.trim(),email:f.email.value.trim(),company:f.company.value.trim(),service:(f.querySelector('input[name=service]:checked')||{}).value||'',message:f.message.value.trim(),budget:f.budget.value.trim()};
+    if(!d.name)return bad(f.name,'Please add your name.');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email))return bad(f.email,'Please add a valid email address.');
+    if(!d.service)return bad(f.querySelector('input[name=service]'),'Please choose the service you need.');
+    if(d.message.length<10)return bad(f.message,'Please tell me a little about the project.');
+    var svc=SV[d.service]||d.service;
+    if(FORM_ENDPOINT){
+      st.className='enq-s';st.textContent='Sending...';
+      var fd=new FormData();fd.append('name',d.name);fd.append('email',d.email);fd.append('company',d.company);fd.append('service',svc);fd.append('message',d.message);fd.append('budget',d.budget);fd.append('_subject','Project enquiry: '+svc+' from '+d.name);
+      fetch(FORM_ENDPOINT,{method:'POST',body:fd,headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;f.reset();st.className='enq-s is-ok';st.textContent='Thank you, '+d.name.split(' ')[0]+'. Your enquiry is on its way and I\'ll reply by email.'}).catch(function(){st.className='enq-s is-err';st.innerHTML='Something went wrong. Please email me at <a href="mailto:'+CONTACT.email+'">'+CONTACT.email+'</a>.'});
+      return;
+    }
+    var body='Hi Shayma,\n\n'+d.message+'\n\nName: '+d.name+'\nEmail: '+d.email+(d.company?'\nCompany: '+d.company:'')+'\nService: '+svc+(d.budget?'\nEstimated budget: '+d.budget:'')+'\n';
+    var url=GMAIL('Project enquiry: '+svc+(d.company?' for '+d.company:''),body),w=null;
+    try{w=window.open(url,'_blank','noopener')}catch(_){}
+    st.className='enq-s is-ok';st.innerHTML='Your enquiry is ready in Gmail. If a new tab didn\'t open, <a href="'+url+'" target="_blank" rel="noopener">open it here</a> or email me at '+CONTACT.email+'.';
+  });
+}
+
+var UDST_URL='https://www.udst.edu.qa/';
+function linkUDST(root){if(!root)return;
+  var re=/University of Doha for Science and Technology|UDST/g,w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){if(!re.test(n.nodeValue)){re.lastIndex=0;return NodeFilter.FILTER_REJECT}re.lastIndex=0;var p=n.parentNode;while(p&&p!==root){if(/^(A|BUTTON|SCRIPT|STYLE|TEXTAREA|OPTION|TITLE|SVG|TEXT|TEXTPATH)$/i.test(p.nodeName)||(p.classList&&p.classList.contains('udst')))return NodeFilter.FILTER_REJECT;p=p.parentNode}return NodeFilter.FILTER_ACCEPT}}),list=[];
+  while(w.nextNode())list.push(w.currentNode);
+  list.forEach(function(n){var t=n.nodeValue,frag=document.createDocumentFragment(),last=0,m;re.lastIndex=0;
+    while((m=re.exec(t))){if(m.index>last)frag.appendChild(document.createTextNode(t.slice(last,m.index)));var a=document.createElement('a');a.className='udst';a.href=UDST_URL;a.target='_blank';a.rel='noopener';a.textContent=m[0];frag.appendChild(a);last=m.index+m[0].length}
+    if(last<t.length)frag.appendChild(document.createTextNode(t.slice(last)));n.parentNode.replaceChild(frag,n)});
+  root.querySelectorAll('img[src*="udst"]').forEach(function(im){if(im.closest('a'))return;var a=document.createElement('a');a.className='udst-logo';a.href=UDST_URL;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label','University of Doha for Science and Technology website');im.parentNode.insertBefore(a,im);a.appendChild(im)});
+}
 function renderCerts(){
   document.getElementById('cgrid').innerHTML=CERTS.map(function(c,i){
     return '<button class="cert rv" type="button" style="--d:'+(i%3)*.08+'s" data-i="'+i+'"><div class="cert-img"><img src="'+c.img+'" alt="'+esc(c.t)+' certificate" loading="lazy"></div><div class="cert-m"><span class="lab">'+esc(c.kind)+', '+esc(c.d)+'</span><b>'+esc(c.t)+'</b><span>'+esc(c.by)+'</span>'+'</div></button>';
@@ -2784,8 +3408,8 @@ function renderCerts(){
   lb.addEventListener('click',function(e){if(e.target===lb||e.target.closest('.lb-x'))lb.close()});
   lb.addEventListener('close',function(){startS()});
 }
-renderWork();renderContact();renderCerts();
-document.getElementById('socials').innerHTML='<a href="mailto:'+CONTACT.email+'" aria-label="Email Shayma">'+ICON.mail+'</a><a href="'+LI_URL+'" target="_blank" rel="noopener" aria-label="Shayma on LinkedIn">'+ICON.linkedin+'</a><a href="'+CONTACT.github+'" target="_blank" rel="noopener" aria-label="Shayma on GitHub">'+ICON.github+'</a>';
+renderWork();renderContact();renderCerts();setTimeout(function(){linkUDST(document.getElementById('home'))},0);renderXpLogos();initEnquiry();initServices();(function(){var t=document.getElementById('talkBtn');if(t)t.href=GMAIL('Hello Shayma')})();
+document.getElementById('socials').innerHTML='<a href="'+GMAIL()+'" target="_blank" rel="noopener" aria-label="Email Shayma">'+ICON.mail+'</a><a href="'+LI_URL+'" target="_blank" rel="noopener" aria-label="Shayma on LinkedIn">'+ICON.linkedin+'</a><a href="'+CONTACT.github+'" target="_blank" rel="noopener" aria-label="Shayma on GitHub">'+ICON.github+'</a>';
 
 var lenis=null;
 if(!RM&&window.Lenis){
@@ -2800,7 +3424,7 @@ function scrollTo(y,imm){
 }
 
 var heroIn=document.getElementById('heroIn'),nav=document.getElementById('nav'),cls=document.querySelectorAll('.cl,.hp');
-var xpEl=document.getElementById('experience'),abWrap=document.querySelector('#about .wrap'),aboutEl=document.getElementById('about'),abImg=document.getElementById('abimg'),heroEl=document.getElementById('top'),lastY=0,tick=false,prog=document.getElementById('prog'),bgp=document.getElementById('bgp');
+var SHEETS=[['services','#about .ab2, #about .wrap'],['work','#services .wrap'],['recognition','#skills .wrap']].map(function(x){return {el:document.getElementById(x[0]),back:document.querySelectorAll(x[1])}}),xpEl=document.getElementById('experience'),abWrap=document.querySelector('#about .wrap'),aboutEl=document.getElementById('about'),abImg=document.getElementById('abimg'),heroEl=document.getElementById('top'),lastY=0,tick=false,prog=document.getElementById('prog'),bgp=document.getElementById('bgp');
 var SM=[],smRun=false;
 function smTick(){var again=false;SM=SM.filter(function(o){return o.el.isConnected});SM.forEach(function(o){var d=o.t-o.c;if(Math.abs(d)<.0004)o.c=o.t;else{o.c+=d*.11;again=true}o.f(o.c)});if(again)requestAnimationFrame(smTick);else smRun=false}
 function smSet(el,t,f){if(RM){f(t);return}var o=el._sm;if(!o){o=el._sm={el:el,c:t};SM.push(o)}o.t=t;o.f=f;if(!smRun){smRun=true;requestAnimationFrame(smTick)}}
@@ -2818,7 +3442,9 @@ function frame(){
     aboutEl.style.setProperty('--k',RM?0:k.toFixed(3));
     document.querySelectorAll('#home .sec-sw').forEach(function(el){var t=el.getBoundingClientRect().top,q=Math.min(1,Math.max(0,(vh-t)/(vh*.8)));smSet(el,RM?1:q,function(c){el.style.setProperty('--p',c.toFixed(4))})});
     if(xpEl){var xt=xpEl.getBoundingClientRect().top,k2=Math.min(1,Math.max(0,(xt-vh*.05)/(vh*.8)));xpEl.style.setProperty('--k',RM?0:k2.toFixed(3));
-      if(abWrap&&!RM){var f=Math.min(1,Math.max(0,1-xt/vh));abWrap.style.transform='translate3d(0,'+(-f*6)+'vh,0) scale('+(1-f*.05)+')';abWrap.style.opacity=String(1-f*.55)}}
+      }
+    SHEETS.forEach(function(sh){if(!sh.el)return;var st=sh.el.getBoundingClientRect().top,k3=Math.min(1,Math.max(0,(st-vh*.05)/(vh*.8)));sh.el.style.setProperty('--k',RM?0:k3.toFixed(3));
+      if(!RM){var f=Math.min(1,Math.max(0,1-st/vh));sh.back.forEach(function(el){el.style.transform='translate3d(0,'+(-f*5)+'vh,0) scale('+(1-f*.04)+')';el.style.opacity=String(1-f*.6)})}});
     heroEl.style.setProperty('--hd',(Math.min(1,Math.max(0,1-at/vh))*.5).toFixed(3));
     heroEl.style.visibility=at<=0?'hidden':'';
   }
@@ -2854,15 +3480,17 @@ function observe(root){
   root.querySelectorAll('.clip:not(.in)').forEach(function(e){var par=e.parentElement;par._clip=e;io.observe(par)});
 }
 
-var curtain=document.getElementById('curtain'),busy=false,mode='home',secMap={top:'top',about:'about',experience:'experience',skills:'skills',certificates:'certificates',work:'work',freelance:'freelance',contact:'contact'};
+var curtain=document.getElementById('curtain'),busy=false,mode='home',secMap={top:'top',services:'services',about:'about',experience:'experience',skills:'skills',recognition:'recognition',certificates:'certificates',work:'work',freelance:'g-client',showcase:'g-pro','g-client':'g-client','g-pro':'g-pro','g-ind':'g-ind',contact:'contact'};
 function setCur(){}
 function wait(ms){return new Promise(function(r){setTimeout(r,ms)})}
+var BASE_TITLE=document.title;
 function setMode(m,key){
-  if(m==='project'){if(key==='internship')renderInternship();else renderProject(byId[key]);document.body.classList.add('proj')}
-  else document.body.classList.remove('proj');
+  if(m==='project'){if(key==='internship')renderInternship();else renderProject(byId[key]);document.body.classList.add('proj');document.title=(key==='internship'?'Internship work':byId[key].title)+' · Shayma Mariey'}
+  else{document.body.classList.remove('proj');document.title=BASE_TITLE}
   mode=m;
   if(lenis)lenis.resize();
 }
+function jumpChapter(){var id=window.__ch;window.__ch=null;if(!id)return;var t=document.getElementById(id);if(t)setTimeout(function(){window.scrollTo(0,t.getBoundingClientRect().top+scrollY-70);if(lenis)lenis.scrollTo(t,{offset:-70,immediate:true})},350)}
 function revealProject(){
   var root=document.getElementById('project');
   root.querySelectorAll('.pin>span').forEach(function(e){e.style.transition='none';e.style.transform='translateY(112%)'});
@@ -2872,7 +3500,7 @@ function revealProject(){
     root.querySelectorAll('.pin>span').forEach(function(e){e.style.transition='transform 1.3s var(--out)';e.style.transform='none'});
     root.querySelectorAll('.pfade').forEach(function(e,i){e.style.transition='opacity 1.2s '+(.35+i*.15)+'s var(--out),transform 1.2s '+(.35+i*.15)+'s var(--out)';e.style.opacity=1;e.style.transform='none'});
   });
-  blendSections(root);observe(root);initAutos(root);initShows(root);
+  blendSections(root);observe(root);initAutos(root);initShows(root);linkUDST(root);jumpChapter();
   root.querySelectorAll('.hz-n').forEach(function(b){b.addEventListener('click',function(){var hz=b.closest('.hz'),i=+b.getAttribute('data-i');if(matchMedia('(max-width:900px)').matches){var c=hz.querySelectorAll('.hz-c')[i];c.parentNode.parentNode.scrollTo({left:c.offsetLeft-20,behavior:'smooth'});return}var top=hz.getBoundingClientRect().top+scrollY,tot=hz.offsetHeight-innerHeight;window.scrollTo({top:top+tot*i/4+2,behavior:'smooth'})})});
   root.querySelectorAll('.jr button,.gt-r,.vt-c,.hz-go').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById(b.getAttribute('data-to'));if(t)window.scrollTo({top:t.getBoundingClientRect().top+scrollY-70,behavior:RM?'auto':'smooth'})})});
   var v=root.querySelector('.lap video');
@@ -2912,7 +3540,10 @@ async function route(first,hh){
   }
 }
 document.addEventListener('click',function(e){
+  var j=e.target.closest&&e.target.closest('a[data-jump]');
+  if(j){e.preventDefault();var t=document.getElementById(j.getAttribute('data-jump'));if(t)scrollTo(t,false);return}
   var l=e.target.closest&&e.target.closest('a[href^="#"]');
+  if(l&&l.hasAttribute('data-ch'))window.__ch=l.getAttribute('data-ch');
   if(l&&!l.hasAttribute('data-sec')&&!e.defaultPrevented&&!e.metaKey&&!e.ctrlKey){
     var hh=l.getAttribute('href');if(hh.length>1){e.preventDefault();
       setHash(hh);route(false,hh);return}}
